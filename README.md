@@ -1,3 +1,5 @@
+**Mitstreiter gesucht!** Wir wollen die Regeln und den Skill gemeinsam weiterentwickeln. Schreiben Sie uns, welche Muster Sie in deutschen Texten stören, oder probieren Sie den Skill aus und berichten Sie davon. Wie Sie mitmachen, steht in [CONTRIBUTING.md](CONTRIBUTING.md).
+
 # german-deslop-text
 
 Regeln für klare deutsche Sachtexte. Sie richten sich an Menschen, die Anleitungen, Berichte, Dokumentation oder Lehrtexte schreiben, und an KI-Agenten, die solche Texte schreiben oder überarbeiten.
