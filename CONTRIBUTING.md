@@ -16,21 +16,21 @@ Die Discussions sind das Forum des Projekts. Dorthin gehört, was noch kein fert
 
 Mit einem Pull Request schlagen Sie eine Änderung an den Dateien selbst vor. Dafür gilt:
 
-- Regeln ändern Sie nur in `docs/regeln.md`. Die Kopie im Ordner des Skills und die Prüfliste in `SKILL.md` entstehen daraus. Wer das Repo betreut, erzeugt sie neu. Sie ändern dort nichts.
+- Regeln ändern Sie nur in `docs/regeln.md`. Die Kopie im Ordner des Skills und die Prüfliste in `SKILL.md` entstehen daraus. Ich erzeuge sie neu. Sie ändern dort nichts.
 - Jede Regel hat dieselbe Form: ein Absatz mit der Regel, dann „Warum“, „Nicht so“, „Eher so“ und wahlweise „Ausnahme“. Der erste Absatz erscheint auch in der Prüfliste und muss dort allein verständlich sein.
 - Die Begründung nennt zuerst, was die Leser von der Regel haben.
 - Das gute Beispiel enthält nur Angaben, die schon im schlechten stehen, und lässt keine Tatsache weg. Es verstößt gegen keine andere Regel.
 - Beispiele stammen aus dem Alltag und sind in eigenen Worten geschrieben.
 - Wenn Sie das Prüfskript ändern, ergänzen Sie einen Test.
 
-Führen Sie vor dem Einreichen die Tests aus und lassen Sie das Prüfskript über die geänderten Texte laufen:
+Lassen Sie vorher bitte die Tests und das Prüfskript laufen:
 
 ```sh
 python3 -B -m unittest discover tests
 python3 -B skills/german-deslop-text/scripts/pruefe_text.py docs/regeln.md
 ```
 
-Die Regeln entstehen außerhalb dieses Repos. Wer das Repo betreut, übernimmt einen angenommenen Vorschlag zuerst dort und führt danach Ihren Pull Request zusammen. Ihr Beitrag bleibt so in der Historie sichtbar.
+Die Regeln entstehen außerhalb dieses Repos. Passt Ihr Vorschlag, übernehme ich ihn zuerst dort und führe danach Ihren Pull Request zusammen. Ihr Beitrag bleibt so in der Historie sichtbar.
 
 ## Was eine gute Regel ausmacht
 
@@ -38,4 +38,4 @@ Eine gute Regel hilft Lesern beim Verstehen. Sie gilt für viele Sachtexte, also
 
 ## Lizenz Ihrer Beiträge
 
-Ihr Beitrag steht unter der Lizenz der Datei, die Sie ändern. Für Texte ist das CC BY 4.0, für das Prüfskript und die Tests die MIT-Lizenz. Reichen Sie nur ein, was Sie selbst geschrieben haben oder unter dieser Lizenz weitergeben dürfen.
+Ihr Beitrag steht unter der Lizenz der Datei, die Sie ändern. Für Texte ist das CC BY 4.0, für das Prüfskript und die Tests die MIT-Lizenz. Schicken Sie mir nur Texte und Code, die Sie selbst geschrieben haben oder unter dieser Lizenz weitergeben dürfen.
