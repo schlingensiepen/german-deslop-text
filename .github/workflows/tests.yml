@@ -1,0 +1,28 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.8", "3.x"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Tests ausführen
+        run: python -B -m unittest discover tests
+      - name: Eigene Texte prüfen
+        run: python -B skills/german-deslop-text/scripts/pruefe_text.py README.md CONTRIBUTING.md docs/regeln.md skills/german-deslop-text/SKILL.md

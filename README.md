@@ -12,7 +12,7 @@ Das Ziel ist Klarheit für die Leser. Ob ein Text von einer KI stammt, lässt si
 
 - [docs/regeln.md](docs/regeln.md) enthält alle Regeln, jede mit ihrem Grund, einem Beispielpaar und den Ausnahmen.
 - [skills/german-deslop-text](skills/german-deslop-text/SKILL.md) enthält dieselben Regeln als Skill. Ein Skill ist ein Ordner mit einer Anleitung, die ein KI-Agent bei passenden Aufträgen liest. Zu diesem Skill gehören eine Prüfliste und ein Prüfskript.
-- `tests` enthält die Tests für das Prüfskript und für die Beispiele in den Regeln.
+- `tests` enthält die Tests für das Prüfskript und für die Beispiele in den Regeln. In [tests/beispiele](tests/beispiele) sehen Sie einen schlechten und einen guten Text über die Kartoffelernte.
 
 ## Mit den Regeln schreiben
 

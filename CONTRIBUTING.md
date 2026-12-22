@@ -60,12 +60,14 @@ python3 -B skills/german-deslop-text/scripts/pruefe_text.py docs/regeln.md
 
 Schicken Sie mir die Änderung dann als Pull Request.
 
-**Zur Not im Browser:** Das geht ohne Installation, aber Sie können die Tests dort nicht ausführen. Das übernehme ich dann.
+**Zur Not im Browser:** Das geht ohne Installation. GitHub führt die Tests aus, sobald der Pull Request angelegt ist.
 
 1. Öffnen Sie [das Prüfskript zum Bearbeiten](https://github.com/schlingensiepen/german-deslop-text/edit/main/skills/german-deslop-text/scripts/pruefe_text.py). GitHub legt dafür eine Kopie in Ihrem Konto an. Speichern Sie Ihre Änderung und legen Sie den Pull Request an.
 2. Öffnen Sie im Pull Request oben den Link zu Ihrem Zweig. Er heißt meist `patch-1`. Sie sind jetzt in Ihrer Kopie.
 3. Öffnen Sie dort `tests/test_pruefe_text.py`, ergänzen Sie den Test und speichern Sie in denselben Zweig. Der Pull Request übernimmt die Änderung von selbst.
-4. Schreiben Sie in den Pull Request, dass Sie die Tests nicht ausgeführt haben.
+4. Sehen Sie unten im Pull Request nach dem Ergebnis der Tests. Ein grüner Haken heißt, dass alles passt. Bei einem ersten Beitrag muss ich den Lauf eventuell erst freigeben.
+
+Ein Beispiel für einen ganzen Text liegt in [tests/beispiele](tests/beispiele): die Kartoffelernte in einer schlechten und einer guten Fassung. Welche Fehler das Skript in der schlechten finden muss, steht in `tests/test_pruefe_text.py`.
 
 Wissen Sie nicht, wie der Test aussehen muss? Dann schreiben Sie nur den Satz dazu, den das Skript melden oder nicht melden soll. Den Test ergänze ich.
 

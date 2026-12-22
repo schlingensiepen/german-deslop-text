@@ -134,6 +134,33 @@ class Skript(unittest.TestCase):
         self.assertEqual(lauf(b"", "gibt-es-nicht.md"), 2)
 
 
+# Welche Fehler das Skript in tests/beispiele/kartoffelernte-schlecht.md finden muss: Zeile und Regel
+KARTOFFELN = [
+    (1, "emoji"),
+    (3, "ankündigung"), (3, "überschrift"),
+    (5, "floskel"), (5, "gedankenstrich"), (5, "nominalstil"), (5, "semikolon"),
+    (7, "anführungszeichen"), (7, "anführungszeichen"), (7, "bedeutung"),
+    (9, "langer-satz"),
+    (11, "absicherung"), (11, "gegensatz"),
+    (13, "satzanfang"),
+    (15, "fett"),
+    (17, "chat-rest"),
+]
+
+
+class Kartoffelernte(unittest.TestCase):
+    def lesen(self, name):
+        return (WURZEL / "tests" / "beispiele" / name).read_text(encoding="utf-8")
+
+    def test_schlechter_text(self):
+        funde = [(f[0], f[1]) for f in modul.pruefe(self.lesen("kartoffelernte-schlecht.md"))]
+        self.assertEqual(sorted(funde), KARTOFFELN)
+        self.assertEqual({regel for _, regel in KARTOFFELN}, set(FAELLE), "jede Prüfung kommt vor")
+
+    def test_guter_text(self):
+        self.assertEqual(modul.pruefe(self.lesen("kartoffelernte-gut.md")), [])
+
+
 class Beispiele(unittest.TestCase):
     def test_gute_beispiele_ohne_fund(self):
         for titel, _, eher in beispiele():
