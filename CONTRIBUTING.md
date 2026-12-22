@@ -29,12 +29,12 @@ Mit einem Pull Request schlagen Sie eine Änderung an den Dateien selbst vor. Am
 
 Ich sehe mir den Vorschlag an und antworte Ihnen dort. Damit er zu den übrigen Regeln passt, gilt:
 
-- Regeln ändern Sie nur in `docs/regeln.md`. Die Kopie im Ordner des Skills und die Prüfliste in `SKILL.md` entstehen daraus. Ich erzeuge sie neu. Sie ändern dort nichts.
+- Regeln ändern Sie nur in `docs/regeln.md`. Die Kopie im Ordner des Skills und die Prüfliste in `SKILL.md` entstehen daraus. Ich erzeuge sie neu. Bitte ändern dort nichts, sonst wird es für mich aufwendiger, sollte Ihnen etwas an der Umsetzung in `SKILL.md` schreiben Sie mir gerne einen Issue dazu.
 - Jede Regel hat dieselbe Form: ein Absatz mit der Regel, dann „Warum“, „Nicht so“, „Eher so“ und wahlweise „Ausnahme“. Der erste Absatz erscheint auch in der Prüfliste und muss dort allein verständlich sein.
 - Die Begründung nennt zuerst, was die Leser von der Regel haben.
 - Das gute Beispiel enthält nur Angaben, die schon im schlechten stehen, und lässt keine Tatsache weg. Es verstößt gegen keine andere Regel.
 - Beispiele stammen aus dem Alltag und sind in eigenen Worten geschrieben.
-- Wenn Sie das Prüfskript ändern, ergänzen Sie einen Test.
+- Wenn Sie das Prüfskript ändern, ergänzen Sie bitte auch einen Test.
 
 Lassen Sie vorher bitte die Tests und das Prüfskript laufen:
 
