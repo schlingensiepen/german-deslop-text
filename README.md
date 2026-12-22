@@ -26,7 +26,7 @@ Der Skill und das Prüfskript liegen im Repository, also in der Ablage dieses Pr
 git clone https://github.com/schlingensiepen/german-deslop-text.git
 ```
 
-Die folgenden Befehle geben Sie in dem Ordner ein, in dem Sie das Projekt heruntergeladen haben.
+Die folgenden Befehle geben Sie in dem Ordner ein, in dem Sie `git clone` ausgeführt haben.
 
 ## Einen Text prüfen
 

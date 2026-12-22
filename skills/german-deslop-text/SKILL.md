@@ -39,11 +39,13 @@ Diese Grundsätze gelten in jedem Ablauf.
    - Trägt der Satz keine Sachaussage, streichen Sie ihn. Das gilt für Ankündigungen, Floskeln, Reste aus dem Chat, Wiederholungen und Lob ohne nachprüfbare Angabe. Ein Beispiel ist „Die innovative Lösung hebt Ihre Zusammenarbeit auf ein neues Niveau“.
    - Trägt der Satz eine Sachaussage und lässt er sich mit den vorhandenen Angaben klarer fassen, formulieren Sie ihn um.
    - Trägt der Satz eine Sachaussage, der eine Angabe fehlt, bleibt er stehen, auch wenn er dann noch gegen die Regel verstößt. Zitieren Sie ihn in den offenen Fragen. Ein Beispiel ist „Eine regelmäßige Datensicherung ist von zentraler Bedeutung“. Der Satz verlangt eine Sicherung. Wie oft und wofür, müssen Sie erfragen.
+   - Trägt nur ein Teil des Satzes eine Sachaussage, behalten Sie diesen Teil und streichen den Rest.
    - Im Zweifel bleibt der Satz stehen und kommt in die offenen Fragen. „Das spart Zeit“ ist zum Beispiel eine Sachaussage, denn man kann nachfragen, wer wobei Zeit spart.
-5. Begründet der Text eine Lösung, ohne das Problem zu nennen, erfinden Sie keines und fragen danach. Beschreibt der Text nur einen Stand oder einen Gegenstand, braucht er kein Problem.
-6. Nennt der Auftrag eine Datei, ändern Sie diese Datei. Eine Kopie legen Sie nur an, wenn der Auftrag eine verlangt. Kam der Text im Gespräch oder dürfen Sie keine Dateien schreiben, steht die neue Fassung in Ihrer Antwort, vor allen Anmerkungen.
-7. Lassen Sie das Prüfskript noch einmal über die neue Fassung laufen.
-8. Nennen Sie in der Antwort getrennt und in dieser Reihenfolge Ihre Annahmen, die Streichungen und die offenen Fragen. Zitieren Sie bei Streichungen und Fragen die Stelle. Eine leere Rubrik entfällt. Haben Sie eine Datei geändert, nennen Sie zuletzt ihren Pfad.
+5. Ist unklar, ob zwei Wörter dieselbe Sache meinen, lassen Sie beide stehen und fragen danach.
+6. Begründet der Text eine Lösung, ohne das Problem zu nennen, erfinden Sie keines und fragen danach. Beschreibt der Text nur einen Stand oder einen Gegenstand, braucht er kein Problem.
+7. Nennt der Auftrag eine Datei, ändern Sie diese Datei. Eine Kopie legen Sie nur an, wenn der Auftrag eine verlangt. Kam der Text im Gespräch oder dürfen Sie keine Dateien schreiben, steht die neue Fassung in Ihrer Antwort, vor allen Anmerkungen.
+8. Lassen Sie das Prüfskript noch einmal über die neue Fassung laufen.
+9. Nennen Sie in der Antwort getrennt und in dieser Reihenfolge Ihre Annahmen, die Streichungen und die offenen Fragen. Zitieren Sie bei Streichungen und Fragen die Stelle. Eine leere Rubrik entfällt. Haben Sie eine Datei geändert, nennen Sie zuletzt ihren Pfad.
 
 ## Prüfen
 
@@ -51,7 +53,8 @@ Diese Grundsätze gelten in jedem Ablauf.
 2. Lassen Sie das [Prüfskript](#das-prüfskript) laufen und gehen Sie den Text mit der [Prüfliste](#prüfliste) durch. Fundstellen des Skripts, die Sie für keinen Fehler halten, lassen Sie weg.
 3. Melden Sie die Befunde in der Reihenfolge des Texts. Jeder Befund nennt die Stelle als Zitat, bei einer Datei auch die Zeile, dazu die verletzte Regel und einen Vorschlag.
 4. Fehlt an einer Stelle eine Angabe, steht statt des Vorschlags die Frage, die der Verfasser beantworten muss.
-5. Finden Sie nichts, sagen Sie das in einem Satz. Verlangt der Auftrag auch eine neue Fassung, folgen Sie dem Ablauf [Überarbeiten](#überarbeiten).
+5. Finden Sie nichts, sagen Sie das in einem Satz.
+6. Verlangt der Auftrag auch eine neue Fassung, folgen Sie dem Ablauf [Überarbeiten](#überarbeiten).
 
 ## Das Prüfskript
 
@@ -96,7 +99,7 @@ Jeder Eintrag nennt den Kern einer Regel. Grund, Beispiele und Ausnahmen stehen 
 - Ein Begriff, ein Wort: Dieselbe Sache heißt im ganzen Text gleich.
 - Fachbegriffe beim ersten Mal erklären: Ein Fachbegriff wird dort erklärt, wo er zum ersten Mal vorkommt. Oft genügt ein Halbsatz.
 - Erfahrung hat einen Träger: Wer sich auf Erfahrung oder Fachleute beruft, sagt, wessen Erfahrung es ist.
-- Was nur heute gilt, trägt ein Datum: Aussagen, die sich bald ändern können, nennen ihren Stand. Zu einem Termin gehört das Jahr.
+- Was nur heute gilt, trägt ein Datum: Aussagen, die sich bald ändern können, nennen ihren Stand. Zu einem Datum gehört das Jahr.
 
 **Weglassen, was nichts beiträgt**
 

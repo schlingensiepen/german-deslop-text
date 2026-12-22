@@ -144,7 +144,7 @@ Wer sich auf Erfahrung oder Fachleute beruft, sagt, wessen Erfahrung es ist.
 
 ### Was nur heute gilt, trägt ein Datum
 
-Aussagen, die sich bald ändern können, nennen ihren Stand. Zu einem Termin gehört das Jahr.
+Aussagen, die sich bald ändern können, nennen ihren Stand. Zu einem Datum gehört das Jahr.
 
 **Warum:** Viele Leser kommen erst Monate oder Jahre später. „Aktuell“ und „derzeit“ sagen ihnen dann nichts mehr.
 

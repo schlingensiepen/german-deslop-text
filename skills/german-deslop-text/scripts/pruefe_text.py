@@ -84,7 +84,7 @@ def verdecken(text):
         (r"https?://\S+", 0),
         (r"^[ \t]*\[(?:[^\]\n])+\]:[ \t].*$", re.M),
         (r"&#?\w+;", 0),
-        (r"</?[A-Za-z][^<>]*>", 0),
+        (r"</?[A-Za-z][\w:-]*(?:\s+[A-Za-z_:][\w:.-]*(?:\s*=\s*(?:\"[^\"]*\"|'[^']*'|[^\s\"'<>]+))?)*\s*/?>", 0),
         (r"(?<=„)[^„“”\"]*(?=“)", 0),
     ):
         text = re.sub(muster, leer, text, flags=flags)
@@ -135,11 +135,15 @@ ABKUERZUNG = "".join(r"(?<!\b" + a + r"\.)" for a in
                       "Art", "evtl", "exkl", "St", "Tel", "Abb", "Tab", "Kap", "S", "Bd"))
 
 
+ORDNUNG = r"\b(?:[Ii]m|[Aa]m|[Dd]er|[Dd]ie|[Dd]as|[Dd]em|[Dd]en|[Dd]es|[Zz]um|[Zz]ur|[Vv]om|[Bb]eim|[Ii]ns) \d{1,2}\.$"
+
+
 def saetze(absatz):
     pos = 0
     for ende in list(re.finditer(ABKUERZUNG + r"(?:(?<=[.!?])|(?<=[.!?]“)|(?<=[.!?]\)))\**\s+(?![a-zäöü])", absatz)) + [None]:
-        if ende and re.search(r"\b\d{1,2}\.$", absatz[pos:ende.start()]) and re.match(ZEIT + r"\b", absatz[ende.end():]):
-            continue  # Datum wie „3. Mai“
+        davor = absatz[pos:ende.start()] if ende else ""
+        if re.search(r"\b\d{1,2}\.$", davor) and (re.match(ZEIT + r"\b", absatz[ende.end():]) or re.search(ORDNUNG, davor)):
+            continue  # „3. Mai“ oder „im 19. Jahrhundert“
         stueck = absatz[pos:ende.start() if ende else len(absatz)]
         if stueck.strip():
             yield pos + len(stueck) - len(stueck.lstrip()), stueck.strip()
