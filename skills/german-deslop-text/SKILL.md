@@ -16,19 +16,19 @@ Das Ziel ist ein Text, den man beim ersten Lesen versteht und der sagt, was geme
 
 ## Beim Überarbeiten
 
-1. Lesen Sie den ganzen Text, bevor Sie etwas ändern.
+1. Lesen Sie den ganzen Text, bevor Sie etwas ändern. Klären Sie, wer ihn liest und wozu. Müssen Sie das annehmen, nennen Sie Ihre Annahme am Ende.
 2. Lesen Sie [references/regeln.md](references/regeln.md).
-3. Lassen Sie das Prüfskript laufen, wenn Sie Programme ausführen dürfen. Der Pfad gilt ab dem Ordner dieses Skills:
+3. Lassen Sie das Prüfskript laufen, wenn Sie Programme ausführen dürfen. Ersetzen Sie `SKILL_ORDNER` durch den Pfad des Ordners, in dem diese Datei liegt:
 
    ```sh
-   python3 scripts/pruefe_text.py DATEI
+   python3 SKILL_ORDNER/scripts/pruefe_text.py DATEI
    ```
 
-   Das Skript braucht Python ab Version 3.8 und keine weiteren Pakete. Es meldet Fundstellen und ändert nichts. Entscheiden Sie bei jeder Fundstelle selbst, ob sie ein Fehler ist.
+   Das Skript braucht Python ab Version 3.8 und keine weiteren Pakete. Es meldet Fundstellen und ändert nichts. Der Rückgabewert 1 bedeutet, dass es Fundstellen gibt. Entscheiden Sie bei jeder Fundstelle selbst, ob sie ein Fehler ist.
 4. Gehen Sie den Text mit der Prüfliste durch. Das Skript findet nur einen kleinen Teil der Muster.
-5. Ändern Sie nur die Form. Behalten Sie jede Tatsache, jede Zahl und jede Einschränkung. Lassen Sie Zitate und Code unverändert.
-6. Fehlt eine Angabe, erfinden Sie keine. Lassen Sie die Stelle stehen und fragen Sie nach.
-7. Geben Sie zuerst den überarbeiteten Text aus, getrennt davon die offenen Fragen.
+5. Ändern Sie nur die Form. Behalten Sie jede Tatsache und jede Einschränkung, auch Zahlen, die zur Sache gehören. Lassen Sie Zitate und Code unverändert. Lob ohne nachprüfbare Angabe ist keine Tatsache und darf entfallen. Nennen Sie am Ende, was Sie gestrichen haben.
+6. Fehlt eine Angabe, erfinden Sie keine. Lassen Sie die Stelle im Text stehen, auch wenn sie dann noch gegen eine Regel verstößt. Zitieren Sie die Stelle in Ihren offenen Fragen. Das gilt auch, wenn der Text kein Problem nennt, das er löst.
+7. Geben Sie zuerst den überarbeiteten Text aus. Danach folgen getrennt Ihre Annahmen, die Streichungen und die offenen Fragen.
 
 Vorgaben des Auftraggebers gehen diesen Regeln vor, zum Beispiel ein Hausstil oder eine festgelegte Anrede.
 
@@ -54,7 +54,7 @@ Vorgaben des Auftraggebers gehen diesen Regeln vor, zum Beispiel ein Hausstil od
 - Nichts abwehren, was niemand behauptet hat: Eine Verneinung steht nur, wenn Leser das Verneinte wirklich annehmen könnten.
 - Beschreiben statt anpreisen: Der Text sagt, was eine Sache kann. Ob sie gut ist, beurteilen die Leser.
 - Keine Reste aus dem Chat: Anrede, Angebote und Rückfragen des Agenten gehören nicht in den fertigen Text.
-- Anzahlen und Nummern nur, wo sie nötig sind: Eine Anzahl oder eine Nummer steht nur dort, wo die Aussage sie braucht.
+- Anzahlen und Nummern nur, wo sie nötig sind: Wie viele Punkte, Abschnitte oder Schritte ein Text hat, steht nur da, wo die Aussage es braucht.
 
 **Den Text aufbauen**
 
@@ -62,7 +62,7 @@ Vorgaben des Auftraggebers gehen diesen Regeln vor, zum Beispiel ein Hausstil od
 - Ein Absatz widerspricht sich nicht: Kein Absatz nimmt zurück, was er eben gesagt hat. Einschränkungen stehen gleich bei der Aussage.
 - Drei Glieder nur bei drei Sachen: Zählen Sie auf, was es gibt, und nicht mehr.
 - Gleiche Satzanfänge nur mit Absicht: Beginnen mehrere Sätze hintereinander gleich, soll das etwas betonen.
-- Der Text ist ohne seine Links verständlich: Was man zum Verstehen braucht, steht im Text selbst. Links vertiefen oder belegen es.
+- Der Text ist ohne seine Links verständlich: Was man zum Verstehen braucht, steht im Text selbst. Links vertiefen oder belegen es. Das gilt auch für Hinweise wie „siehe Intranet“.
 - So lang, wie der Gedanke es braucht: Ein Text ist fertig, wenn der Gedanke vollständig ist. Eine Mindestlänge gibt es nicht.
 
 **Zeichen und Hervorhebungen**

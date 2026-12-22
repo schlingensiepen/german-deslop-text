@@ -30,8 +30,8 @@ MUSTER = [
     ("anführungszeichen", "deutsche Anführungszeichen setzen: „…“", r'"|”|(?<!\S)“(?=\w)'),
     ("chat-rest", "Rest aus dem Chat entfernen",
      r"\bGerne!|\bHier ist (?:die|der|das|eine|ein|dein|deine|Ihre?) (?:überarbeitete|gewünschte|angepasste|neue)"
-     r"|[Ii]ch hoffe, (?:das|dies) hilft|[Ll]ass(?:en Sie)? (?:es )?mich wissen|[Ss]tand meines Wissens"
-     r"|[Mm]öchtest du, dass ich|[Ss]oll ich (?:dir|Ihnen)\b"),
+     r"|[Ii]ch hoffe, [^.!?\n]{1,50} (?:hilft|helfen|gefällt)\b|[Ll]ass(?:en Sie)? (?:es )?mich wissen|[Ss]tand meines Wissens"
+     r"|[Mm]öchtest du, dass ich|\bSoll ich (?:dir|Ihnen|noch|auch|daraus)\b"),
     ("ankündigung", "mit der Aussage beginnen",
      r"[Ii]m Folgenden\b|[Ii]n diesem (?:Abschnitt|Kapitel|Artikel|Dokument) (?:wird|werden|geht|erfahren|zeigen|erläutern)"),
     ("floskel", "streichen oder durch die Aussage ersetzen",

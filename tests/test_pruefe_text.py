@@ -10,6 +10,7 @@ WURZEL = pathlib.Path(__file__).resolve().parent.parent
 SKRIPT = WURZEL / "skills" / "german-deslop-text" / "scripts" / "pruefe_text.py"
 spec = importlib.util.spec_from_file_location("pruefe_text", SKRIPT)
 modul = importlib.util.module_from_spec(spec)
+sys.dont_write_bytecode = True
 spec.loader.exec_module(modul)
 
 
@@ -76,6 +77,11 @@ class Skript(unittest.TestCase):
                      "Das kostet z. B. 5 Euro.", "- erster Punkt\n- zweiter Punkt", "„Hallo“, sagte sie."):
             with self.subTest(text):
                 self.assertEqual(regeln(text), [])
+
+    def test_weitere_chat_reste(self):
+        for text in ("Ich hoffe, diese Übersicht hilft Ihnen weiter!", "Soll ich noch eine Kurzfassung erstellen?"):
+            with self.subTest(text):
+                self.assertEqual(regeln(text), ["chat-rest"])
 
     def test_zeilennummer(self):
         self.assertEqual(modul.pruefe("Eins.\n\nZwei; drei.")[0][0], 3)

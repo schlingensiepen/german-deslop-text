@@ -202,7 +202,7 @@ Anrede, Angebote und Rückfragen des Agenten gehören nicht in den fertigen Text
 
 ### Anzahlen und Nummern nur, wo sie nötig sind
 
-Eine Anzahl oder eine Nummer steht nur dort, wo die Aussage sie braucht.
+Wie viele Punkte, Abschnitte oder Schritte ein Text hat, steht nur da, wo die Aussage es braucht.
 
 **Warum:** Ändert sich die Menge, stimmt der Satz nicht mehr. Solche Fehler fallen kaum auf.
 
@@ -214,7 +214,7 @@ Eine Anzahl oder eine Nummer steht nur dort, wo die Aussage sie braucht.
 
 > Vor der Abnahme müssen diese Punkte erledigt sein.
 
-**Ausnahme:** „Drehen Sie alle vier Schrauben fest“ braucht die Zahl, weil man sonst eine vergessen kann.
+**Ausnahme:** Zahlen, die zur Sache gehören, bleiben. „Drehen Sie alle vier Schrauben fest“ braucht die Zahl, weil man sonst eine vergessen kann.
 
 ## Den Text aufbauen
 
@@ -280,7 +280,7 @@ Beginnen mehrere Sätze hintereinander gleich, soll das etwas betonen.
 
 ### Der Text ist ohne seine Links verständlich
 
-Was man zum Verstehen braucht, steht im Text selbst. Links vertiefen oder belegen es.
+Was man zum Verstehen braucht, steht im Text selbst. Links vertiefen oder belegen es. Das gilt auch für Hinweise wie „siehe Intranet“.
 
 **Warum:** Links gehen kaputt, und viele Leser folgen ihnen nicht. Außerdem unterbricht jeder Sprung das Lesen.
 
