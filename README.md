@@ -61,7 +61,7 @@ Die Regeln sind nicht vollständig. Melden Sie Muster, die fehlen, und Regeln, d
 
 - Ein **[Issue](https://github.com/schlingensiepen/german-deslop-text/issues/new/choose)** ist eine Meldung an das Projekt. Dorthin gehören Wünsche und Fehler. Kurze Fragen im Textfeld führen Sie durch die Meldung.
 - Die **[Discussions](https://github.com/schlingensiepen/german-deslop-text/discussions)** sind das Forum des Projekts. Dorthin gehören offene Fragen, Anregungen und Erfahrungen mit dem Skill.
-- Ein **[Pull Request](CONTRIBUTING.md#pull-request-ein-fertiger-vorschlag)** ist ein fertiger Änderungsvorschlag an den Dateien. Das geht auch direkt im Browser.
+- Ein **[Pull Request](CONTRIBUTING.md#eine-regel-selbst-schreiben)** ist ein fertiger Änderungsvorschlag an den Dateien. Das geht auch direkt im Browser.
 
 Regeln ändern Sie nur in `docs/regeln.md`. Zu einer Änderung am Prüfskript gehört ein Test. Die Einzelheiten stehen in [CONTRIBUTING.md](CONTRIBUTING.md).
 
