@@ -59,9 +59,9 @@ Anderen Agenten, die Dateien lesen können, nennen Sie den Pfad zur Datei `SKILL
 
 Die Regeln sind nicht vollständig. Melden Sie Muster, die fehlen, und Regeln, die in Ihren Texten nicht passen. Auf GitHub gibt es dafür diese Wege:
 
-- Ein **Issue** ist eine Meldung an das Projekt. Dorthin gehören Wünsche und Fehler.
-- Die **Discussions** sind das Forum des Projekts. Dorthin gehören offene Fragen.
-- Ein **Pull Request** ist ein fertiger Änderungsvorschlag an den Dateien.
+- Ein **[Issue](https://github.com/schlingensiepen/german-deslop-text/issues/new/choose)** ist eine Meldung an das Projekt. Dorthin gehören Wünsche und Fehler.
+- Die **[Discussions](https://github.com/schlingensiepen/german-deslop-text/discussions)** sind das Forum des Projekts. Dorthin gehören offene Fragen.
+- Ein **[Pull Request](CONTRIBUTING.md#pull-request-ein-fertiger-vorschlag)** ist ein fertiger Änderungsvorschlag an den Dateien.
 
 Regeln ändern Sie nur in `docs/regeln.md`. Zu einer Änderung am Prüfskript gehört ein Test. Die Einzelheiten stehen in [CONTRIBUTING.md](CONTRIBUTING.md).
 
