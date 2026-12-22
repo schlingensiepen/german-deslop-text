@@ -1,4 +1,4 @@
-**Mitstreiter gesucht!** Wir wollen die Regeln und den Skill gemeinsam weiterentwickeln. Schreiben Sie uns, welche Muster Sie in deutschen Texten stören, oder probieren Sie den Skill aus und berichten Sie davon. Wie Sie mitmachen, steht in [CONTRIBUTING.md](CONTRIBUTING.md).
+**Mitstreiter gesucht!** Ich möchte die Regeln und den Skill gemeinsam mit anderen weiterentwickeln. Schreiben Sie mir, welche Muster Sie in deutschen Texten stören, oder probieren Sie den Skill aus und berichten Sie davon. Wie Sie mitmachen, steht in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 # german-deslop-text
 
