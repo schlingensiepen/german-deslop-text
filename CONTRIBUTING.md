@@ -45,18 +45,29 @@ Dafür müssen Sie nicht programmieren können. Besonders hilfreich sind Sätze,
 
 ### Das Skript selbst ändern
 
-Legen Sie über [Fork](https://github.com/schlingensiepen/german-deslop-text/fork) eine Kopie des Projekts in Ihrem Konto an und laden Sie diese herunter. Ändern Sie dort das Skript und schicken Sie mir die Änderung als Pull Request. Bitte achten Sie dabei auf diese Punkte:
+Bitte achten Sie auf diese Punkte:
 
 - Ergänzen Sie in `tests/test_pruefe_text.py` einen Test, der Ihre Änderung zeigt.
 - Das Skript läuft ab Python 3.8 und braucht keine weiteren Pakete. Das soll so bleiben.
 - Das Skript meldet nur Fundstellen und ändert keine Texte.
 
-Lassen Sie vorher bitte die Tests laufen und prüfen Sie, ob das Skript in den Regeln nichts Falsches meldet:
+**Am besten auf Ihrem Rechner:** Legen Sie über [Fork](https://github.com/schlingensiepen/german-deslop-text/fork) eine Kopie des Projekts in Ihrem Konto an und laden Sie diese herunter. Ändern Sie dort das Skript und den Test. Lassen Sie danach die Tests laufen und prüfen Sie, ob das Skript in den Regeln nichts Falsches meldet:
 
 ```sh
 python3 -B -m unittest discover tests
 python3 -B skills/german-deslop-text/scripts/pruefe_text.py docs/regeln.md
 ```
+
+Schicken Sie mir die Änderung dann als Pull Request.
+
+**Zur Not im Browser:** Das geht ohne Installation, aber Sie können die Tests dort nicht ausführen. Das übernehme ich dann.
+
+1. Öffnen Sie [das Prüfskript zum Bearbeiten](https://github.com/schlingensiepen/german-deslop-text/edit/main/skills/german-deslop-text/scripts/pruefe_text.py). GitHub legt dafür eine Kopie in Ihrem Konto an. Speichern Sie Ihre Änderung und legen Sie den Pull Request an.
+2. Öffnen Sie im Pull Request oben den Link zu Ihrem Zweig. Er heißt meist `patch-1`. Sie sind jetzt in Ihrer Kopie.
+3. Öffnen Sie dort `tests/test_pruefe_text.py`, ergänzen Sie den Test und speichern Sie in denselben Zweig. Der Pull Request übernimmt die Änderung von selbst.
+4. Schreiben Sie in den Pull Request, dass Sie die Tests nicht ausgeführt haben.
+
+Wissen Sie nicht, wie der Test aussehen muss? Dann schreiben Sie nur den Satz dazu, den das Skript melden oder nicht melden soll. Den Test ergänze ich.
 
 ## Fragen, Anregungen und Erfahrungen
 
