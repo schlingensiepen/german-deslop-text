@@ -37,6 +37,8 @@ FAELLE = {
     "floskel": "Es ist zu beachten, dass Regen fällt.",
     "bedeutung": "Ordnung ist von zentraler Bedeutung.",
     "gegensatz": "Das ist kein Zufall, sondern Absicht.",
+    "nominalstil": "Die Lieferung erfolgt am Montag.",
+    "absicherung": "Das kann möglicherweise helfen.",
     "langer-satz": "Der Hund " + "läuft schnell " * 16 + "nach Hause.",
     "fett": "**Eins** und **zwei** und **drei**.",
     "satzanfang": "Das Rad rollt. Das Rad quietscht. Das Rad bremst.",
@@ -54,6 +56,9 @@ ERWARTET = {
     "Kein Gedankenstrich im Fließtext": "gedankenstrich",
     "Deutsche Anführungszeichen": "anführungszeichen",
     "Keine Emojis": "emoji",
+    "Verben statt Substantive": "nominalstil",
+    "Eine Einschränkung genügt": "absicherung",
+    "Der letzte Satz wiederholt nicht": "floskel",
     "Fett bleibt sparsam": "fett",
 }
 
@@ -74,14 +79,36 @@ class Skript(unittest.TestCase):
 
     def test_kein_fehlalarm(self):
         for text in ("Geöffnet ist 9–12 Uhr.", "Geöffnet ist 9 – 12 Uhr.", "Ein- und Ausgang sind offen.",
-                     "Das kostet z. B. 5 Euro.", "- erster Punkt\n- zweiter Punkt", "„Hallo“, sagte sie."):
+                     "Das kostet z. B. 5 Euro.", "- erster Punkt\n- zweiter Punkt", "„Hallo“, sagte sie.",
+                     "Berlin–Hamburg dauert lange.", "Offen ist Mo – Fr.", "Offen ist Montag - Freitag.", "| A | – |",
+                     "# Teil 1 – Einführung", "A &quot;B&quot; &auml; &#8211;", "Der Schirm misst 5\" quer.",
+                     "Das gilt nicht nur für Mieter, sondern auch für Gäste.", "Alles erledigt ✓",
+                     "Text.\n\n    a; b\n", "- Das geht nicht\n- Anderes geht\n\nWir prüfen, sondern gehen.",
+                     "Geöffnet ist von 9 Uhr – 12 Uhr.", "| **A** | **B** | **C** |\n|---|---|---|",
+                     "Im Rahmen der Tür steht ein Kind.", "Sie spielte die große Rolle im Film.",
+                     "# Rückgabe\n\nFür die Rückgabe gilt eine Frist.",
+                     "Der Bau begann im Jahr 2018. " + "Danach " + "ging es schnell " * 9 + "voran."):
             with self.subTest(text):
                 self.assertEqual(regeln(text), [])
 
     def test_weitere_chat_reste(self):
-        for text in ("Ich hoffe, diese Übersicht hilft Ihnen weiter!", "Soll ich noch eine Kurzfassung erstellen?"):
+        for text in ("Ich hoffe, diese Übersicht hilft Ihnen weiter!", "Soll ich noch eine Kurzfassung erstellen?",
+                     "Möchten Sie, dass ich den Text kürze?", "Ich hoffe, das ist hilfreich."):
             with self.subTest(text):
                 self.assertEqual(regeln(text), ["chat-rest"])
+
+    def test_fruehere_luecken(self):
+        for text, regel in (("Natürlich! Hier ist der Text.", "chat-rest"), ("Es regnet. Es schneit. Es stürmt.", "satzanfang"),
+                            ("# Datensicherung\n\nDie Datensicherung ist ein Teil der Arbeit.", "überschrift"),
+                            ("Nicht die Technik entscheidet. Sondern der Mensch.", "gegensatz"), ("Es klappt--das hilft.", "gedankenstrich"),
+                            ("Der Bau begann 2018. Der Bau lief bis 2020. Der Bau endete dann.", "satzanfang"),
+                            ("Er nahm ggf. " + "noch ein Brot " * 10 + "mit.", "langer-satz"), ("Los ⏰", "emoji"), ("Schritt 1" + chr(0xFE0F) + chr(0x20E3) + " folgt.", "emoji")):
+            with self.subTest(text):
+                self.assertEqual(regeln(text), [regel])
+
+    def test_bom(self):
+        lauf = subprocess.run([sys.executable, SKRIPT, "-"], input="---\na: b; c\n---\nText.".encode("utf-8-sig"), capture_output=True)
+        self.assertEqual(lauf.returncode, 0)
 
     def test_zeilennummer(self):
         self.assertEqual(modul.pruefe("Eins.\n\nZwei; drei.")[0][0], 3)

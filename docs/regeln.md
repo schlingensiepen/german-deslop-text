@@ -2,97 +2,131 @@
 
 Die Regeln gelten für Anleitungen, Berichte, Dokumentation und Lehrtexte. Für Literatur und Werbung sind sie nicht gedacht. Jede Regel nennt ihren Grund. Passt der Grund in einem Fall nicht, gilt dort auch die Regel nicht.
 
+Jedes Beispielpaar zeigt denselben Inhalt in zwei Fassungen. Die bessere Fassung enthält nur Angaben, die schon in der schlechteren stehen. Weggelassen ist nur, was den Lesern keine Auskunft gibt.
+
 ## Klar sagen, was gemeint ist
 
-### Ein Gedanke je Satz
+### Ein Satz, eine Aussage
 
-Jeder Hauptsatz kann für sich allein stehen. Gehören zwei Sachverhalte zusammen, zeigt ein Nebensatz mit „weil“, „damit“ oder „sodass“ den Zusammenhang.
+Ein Satz trägt eine Aussage. Gehören zwei Aussagen zusammen, nennt ein Wort wie „weil“, „wenn“, „obwohl“ oder „sodass“ den Zusammenhang.
 
-**Warum:** Wer einen langen Satz liest, muss sich den Anfang merken, bis das Ende kommt. Steht der Zusammenhang nicht da, muss man ihn erraten.
-
-**Nicht so:**
-
-> Die Pumpe läuft im Dauerbetrieb, der Verschleiß steigt, eine Wartung alle sechs Monate ist vorgesehen, Ersatzteile liegen im Lager.
-
-**Eher so:**
-
-> Die Pumpe wird alle sechs Monate gewartet, weil sie im Dauerbetrieb schneller verschleißt. Ersatzteile liegen im Lager.
-
-### Das Semikolon bleibt die Ausnahme
-
-Zwischen zwei Hauptsätzen steht ein Punkt. Hängen sie zusammen, wird einer davon zum Nebensatz.
-
-**Warum:** Im Deutschen ist das Semikolon selten. Sprachmodelle setzen es oft und lassen damit offen, wie zwei Aussagen zusammenhängen.
+**Warum:** Stehen Aussagen nur mit Komma nebeneinander, müssen Leser selbst herausfinden, was sie miteinander zu tun haben.
 
 **Nicht so:**
 
-> Der Antrag ist vollständig; die Prüfung dauert zwei Wochen.
+> Der Aufzug wird am Montag gewartet, er steht bis 14 Uhr still, der Lieferdienst nutzt so lange die Rampe im Hof, der Schlüssel dafür liegt am Empfang.
 
 **Eher so:**
 
-> Der Antrag ist vollständig. Die Prüfung dauert zwei Wochen.
-
-**Ausnahme:** In langen Aufzählungen, deren Glieder selbst Kommas enthalten, kann ein Semikolon helfen.
+> Der Aufzug steht am Montag bis 14 Uhr still, weil er gewartet wird. So lange nutzt der Lieferdienst die Rampe im Hof. Der Schlüssel dafür liegt am Empfang.
 
 ### Man erkennt, wer handelt
 
-Leser wissen bei jeder Handlung, wer sie ausführt. Das Passiv steht nur, wenn der Handelnde keine Rolle spielt oder bewusst ungenannt bleibt.
+Bei jeder Handlung ist klar, wer sie ausführt. Das Passiv steht sparsam oder mit Absicht.
 
-**Warum:** In einer Anleitung entscheidet diese Angabe darüber, ob der Leser etwas tun muss oder warten kann.
+**Warum:** Leser einer Anleitung müssen wissen, ob sie selbst etwas tun müssen oder warten können.
 
 **Nicht so:**
 
-> Nach der Anmeldung wird das Formular geprüft und die Freigabe erteilt.
+> Der Antrag ist von Ihnen bis zum 15. März einzureichen. Danach wird er vom Prüfungsamt geprüft.
 
 **Eher so:**
 
-> Nach der Anmeldung prüft die Personalabteilung das Formular. Danach gibt Ihre Teamleitung den Zugang frei.
+> Reichen Sie den Antrag bis zum 15. März ein. Danach prüft ihn das Prüfungsamt.
 
-**Ausnahme:** „Das Gebäude wurde 1974 errichtet“ ist in Ordnung, wenn es nur um das Alter geht.
+**Ausnahme:** Das Passiv passt, wenn der Handelnde unbekannt ist oder keine Rolle spielt: „Das Rathaus wurde 1974 gebaut.“
+
+### Verben statt Substantive
+
+Was jemand tut, steht im Verb. Blasse Verben wie „erfolgen“ und „durchführen“ zeigen an, dass die Handlung in ein Substantiv gerutscht ist, zum Beispiel in „Durchführung“ oder „Prüfung“.
+
+**Warum:** Leser finden die Handlung am schnellsten im Verb. Ein Satz aus Substantiven ist länger und verschweigt leicht, wer handelt.
+
+**Nicht so:**
+
+> Die Durchführung der Zählerablesung erfolgt einmal im Jahr durch den Hausmeister.
+
+**Eher so:**
+
+> Der Hausmeister liest die Zähler einmal im Jahr ab.
+
+**Ausnahme:** Das Substantiv bleibt, wenn der Text die Sache meint und nicht das Tun: „Die Kündigung muss schriftlich vorliegen.“
 
 ### Erst das Problem, dann die Lösung
 
-Der Text zeigt zuerst, was ohne die Lösung schiefgeht. Dann erklärt er die Lösung.
+Führt der Text eine Lösung oder eine Vorschrift ein, zeigt er zuerst das Problem, das sie behebt.
 
-**Warum:** Eine Lösung ohne Problem wirkt willkürlich. Leser können sie weder einordnen noch auf andere Fälle übertragen.
+**Warum:** Wer das Problem kennt, kann die Lösung einordnen und auf andere Fälle übertragen.
 
 **Nicht so:**
 
-> Dateien werden beim Öffnen gesperrt. Die Sperre endet beim Schließen.
+> Die Bibliothek verleiht neue Bücher nur noch für zwei Wochen. Der Grund: Früher waren sie oft monatelang vergriffen.
 
 **Eher so:**
 
-> Bearbeiten zwei Personen dieselbe Datei, überschreibt die zweite die Änderungen der ersten. Deshalb sperrt das Programm eine Datei, solange jemand sie geöffnet hat.
+> Neue Bücher waren früher oft monatelang vergriffen. Deshalb verleiht die Bibliothek sie nur noch für zwei Wochen.
 
-**Ausnahme:** Wer eine Anleitung nur zum Nachschlagen nutzt, braucht zuerst den Handgriff.
+**Ausnahme:** In einem Bericht darf das Ergebnis vorn stehen. Wer etwas nachschlägt, braucht zuerst den Handgriff.
 
 ### „Wichtig“ braucht ein Wofür
 
-Wörter wie „wichtig“, „zentral“ oder „entscheidend“ stehen nur zusammen mit dem Grund.
+Wörter wie „wichtig“, „zentral“ oder „entscheidend“ stehen nur zusammen mit dem Grund. Oft genügt der Grund allein.
 
-**Warum:** Das Wort allein behauptet Bedeutung. Erst der Grund hilft beim Entscheiden.
+**Warum:** Leser können erst mit dem Grund entscheiden, was sie tun. Das Wort allein behauptet nur, dass etwas Bedeutung hat.
 
 **Nicht so:**
 
-> Eine regelmäßige Datensicherung ist von zentraler Bedeutung.
+> Die tägliche Datensicherung ist von zentraler Bedeutung. Bei einem Ausfall der Festplatte geht dann höchstens die Arbeit eines Tages verloren.
 
 **Eher so:**
 
-> Sichern Sie die Daten täglich. Fällt der Server aus, verlieren Sie dann höchstens die Arbeit eines Tages.
+> Wer die Daten täglich sichert, verliert bei einem Ausfall der Festplatte höchstens die Arbeit eines Tages.
+
+### Eine Einschränkung genügt
+
+Jede Aussage trägt höchstens eine Einschränkung. Am besten nennt der Text die Bedingung, unter der sie gilt.
+
+**Warum:** Leser wollen wissen, womit sie rechnen müssen. Gehäufte Absicherungen wie „kann unter Umständen möglicherweise“ sagen das nicht.
+
+**Nicht so:**
+
+> Bei Frost kann es unter Umständen möglicherweise vorkommen, dass der Bus eventuell später fährt.
+
+**Eher so:**
+
+> Bei Frost fährt der Bus möglicherweise später.
+
+**Ausnahme:** Die eine Einschränkung bleibt stehen, wenn etwas wirklich unsicher ist.
 
 ### Ein Begriff, ein Wort
 
-Ein Fachbegriff wird beim ersten Auftreten erklärt. Danach heißt dieselbe Sache immer gleich.
+Dieselbe Sache heißt im ganzen Text gleich.
 
-**Warum:** Leser halten zwei Wörter für zwei Sachen. Abwechslung im Ausdruck macht einen Sachtext deshalb unklar.
+**Warum:** Leser halten zwei Wörter für zwei Sachen. Abwechslung im Ausdruck führt sie in die Irre.
 
 **Nicht so:**
 
-> Der Vertrag endet nach zwei Jahren. Die Vereinbarung kann vorher gekündigt werden. Das Abkommen bleibt sonst bestehen.
+> Der Vertrag läuft zwei Jahre. Sie können die Vereinbarung mit einer Frist von drei Monaten kündigen. Ohne Kündigung verlängert sich das Abkommen um ein Jahr.
 
 **Eher so:**
 
-> Der Vertrag endet nach zwei Jahren. Sie können ihn vorher kündigen.
+> Der Vertrag läuft zwei Jahre. Sie können ihn mit einer Frist von drei Monaten kündigen. Ohne Kündigung verlängert er sich um ein Jahr.
+
+### Fachbegriffe beim ersten Mal erklären
+
+Ein Fachbegriff wird dort erklärt, wo er zum ersten Mal vorkommt. Oft genügt ein Halbsatz.
+
+**Warum:** Wer den Begriff nicht kennt, versteht sonst auch das Weitere nicht.
+
+**Nicht so:**
+
+> Bei Zahlung innerhalb von zehn Tagen gewähren wir 2 Prozent Skonto. Das Skonto ziehen Sie selbst vom Rechnungsbetrag ab. Skonto ist ein Preisnachlass für schnelles Bezahlen.
+
+**Eher so:**
+
+> Bei Zahlung innerhalb von zehn Tagen gewähren wir 2 Prozent Skonto, also einen Preisnachlass für schnelles Bezahlen. Das Skonto ziehen Sie selbst vom Rechnungsbetrag ab.
+
+**Ausnahme:** Begriffe, die alle Leser sicher kennen, brauchen keine Erklärung.
 
 ### Erfahrung hat einen Träger
 
@@ -102,71 +136,77 @@ Wer sich auf Erfahrung oder Fachleute beruft, sagt, wessen Erfahrung es ist.
 
 **Nicht so:**
 
-> Erfahrungsgemäß dauert die Umstellung länger als geplant.
+> Erfahrungsgemäß dauert ein Umzug länger als geplant. Bei unseren letzten vier Umzügen war das jedenfalls so.
 
 **Eher so:**
 
-> In unseren letzten vier Projekten dauerte die Umstellung im Schnitt drei Wochen länger als geplant.
+> Unsere letzten vier Umzüge dauerten alle länger als geplant.
 
 ### Was nur heute gilt, trägt ein Datum
 
 Aussagen, die sich bald ändern können, nennen ihren Stand.
 
-**Warum:** Texte werden oft erst Jahre später gelesen. „Aktuell“ und „derzeit“ sagen dann nichts mehr.
+**Warum:** Viele Leser kommen erst Monate oder Jahre später. „Aktuell“ und „derzeit“ sagen ihnen dann nichts mehr.
 
 **Nicht so:**
 
-> Aktuell kostet der Tarif 12 Euro im Monat.
+> Die Monatskarte kostet aktuell 58 Euro. Der Preis gilt seit dem 1. März 2026.
 
 **Eher so:**
 
-> Der Tarif kostet 12 Euro im Monat (Stand März 2026).
+> Seit dem 1. März 2026 kostet die Monatskarte 58 Euro.
+
+**Ausnahme:** Trägt das ganze Dokument ein Datum, genügt das.
 
 ## Weglassen, was nichts beiträgt
 
 ### Keine Füllwörter und Floskeln
 
-Ein Wort bleibt nur stehen, wenn ohne es etwas fehlt.
+Ein Wort bleibt nur stehen, wenn ohne es etwas fehlt. Das gilt auch für Fragen, die der Text sich selbst stellt, und für übersetzte Wendungen wie „am Ende des Tages“.
 
-**Warum:** Floskeln verlängern den Text und verdecken die Aussage. Sprachmodelle greifen oft zu ihnen, weil sie fast überall passen.
+**Warum:** Leser kommen schneller zur Aussage, wenn nichts davorsteht.
 
 **Nicht so:**
 
-> Es ist grundsätzlich zu beachten, dass im Rahmen der Umsetzung natürlich auch die Kosten eine Rolle spielen.
+> Es ist grundsätzlich zu beachten, dass im Rahmen der Renovierung natürlich auch Kosten anfallen. Doch was heißt das konkret? Am Ende des Tages reden wir von etwa 8.000 Euro.
 
 **Eher so:**
 
-> Die Umsetzung kostet etwa 8.000 Euro.
+> Die Renovierung kostet etwa 8.000 Euro.
 
 ### Den Inhalt nicht ankündigen
 
 Der Text beginnt mit der Aussage. Er kündigt sie nicht an.
 
-**Warum:** Eine Ankündigung kostet einen Satz und enthält keine Information.
+**Warum:** Eine Ankündigung kostet die Leser einen Satz und enthält keine Auskunft.
 
 **Nicht so:**
 
-> Im Folgenden wird erläutert, wie Sie das Gerät reinigen. Dabei sind mehrere Aspekte zu betrachten.
+> Überschrift: Kaffeemaschine entkalken
+>
+> Im Folgenden wird erläutert, wie Sie die Kaffeemaschine entkalken. Füllen Sie den Entkalker in den Wassertank und starten Sie das Reinigungsprogramm.
 
 **Eher so:**
 
-> Ziehen Sie vor dem Reinigen den Netzstecker. Wischen Sie das Gehäuse mit einem feuchten Tuch ab.
+> Überschrift: Kaffeemaschine entkalken
+>
+> Füllen Sie den Entkalker in den Wassertank und starten Sie das Reinigungsprogramm.
 
-**Ausnahme:** Eine Einleitung darf sagen, worum es geht und wem der Text nützt. Auch ein Vorverweis ist erlaubt, am besten als Link.
+**Ausnahme:** Eine Einleitung darf einmal am Anfang sagen, worum es geht und wem der Text nützt. Auch ein Verweis auf eine spätere Stelle ist erlaubt, am besten als Link.
 
 ### Nichts abwehren, was niemand behauptet hat
 
 Eine Verneinung steht nur, wenn Leser das Verneinte wirklich annehmen könnten.
 
-**Warum:** Sprachmodelle bauen gern Gegensätze wie „nicht X, sondern Y“. Ohne echten Irrtum lenkt das X nur ab.
+**Warum:** Sonst müssen Leser erst einen Gedanken verwerfen, den sie nie hatten. Das passiert leicht bei „nicht X, sondern Y“.
 
 **Nicht so:**
 
-> Die Checkliste ist kein Selbstzweck, sondern ein wertvolles Werkzeug.
+> Die Packliste ist kein Selbstzweck, sondern eine Hilfe: Mit ihr vergessen Sie beim Umzug keinen Karton.
 
 **Eher so:**
 
-> Mit der Checkliste vergessen Sie beim Umzug keinen Zähler.
+> Mit der Packliste vergessen Sie beim Umzug keinen Karton.
 
 **Ausnahme:** „Die Frist beginnt nicht mit dem Datum des Briefs, sondern mit der Zustellung“ räumt einen verbreiteten Irrtum aus.
 
@@ -174,25 +214,29 @@ Eine Verneinung steht nur, wenn Leser das Verneinte wirklich annehmen könnten.
 
 Der Text sagt, was eine Sache kann. Ob sie gut ist, beurteilen die Leser.
 
-**Warum:** Lob ohne Beleg klingt nach Werbung. Es kostet Vertrauen, auch bei den Aussagen, die stimmen.
+**Warum:** Eine Beschreibung können Leser prüfen, ein Lob nicht.
 
 **Nicht so:**
 
-> Die innovative Lösung hebt Ihre Zusammenarbeit auf ein neues Niveau.
+> Der innovative Teamkalender hebt Ihre Urlaubsplanung auf ein neues Niveau: Alle im Team sehen, wer wann Urlaub hat.
 
 **Eher so:**
 
-> Mit dem Kalender sehen alle im Team, wer wann Urlaub hat.
+> Im Teamkalender sehen alle im Team, wer wann Urlaub hat.
 
 ### Keine Reste aus dem Chat
 
-Anrede, Angebote und Rückfragen des Agenten gehören nicht in den fertigen Text.
+Anrede, Angebote und Rückfragen aus dem Gespräch mit einem Sprachmodell gehören nicht in den fertigen Text.
 
-**Warum:** Solche Sätze richten sich an die Person, die den Text bestellt hat. Die späteren Leser verwirren sie.
+**Warum:** Die späteren Leser waren bei dem Gespräch nicht dabei. Solche Sätze verwirren sie.
 
 **Nicht so:**
 
-> Gerne! Hier ist die überarbeitete Fassung der Hausordnung. Ich hoffe, das hilft dir weiter.
+> Gerne! Hier ist die überarbeitete Fassung der Hausordnung:
+>
+> Die Hausordnung gilt für alle Mieter und ihre Gäste.
+>
+> Ich hoffe, das hilft dir weiter. Soll ich noch eine Kurzfassung erstellen?
 
 **Eher so:**
 
@@ -202,19 +246,35 @@ Anrede, Angebote und Rückfragen des Agenten gehören nicht in den fertigen Text
 
 ### Anzahlen und Nummern nur, wo sie nötig sind
 
-Wie viele Punkte, Abschnitte oder Schritte ein Text hat, steht nur da, wo die Aussage es braucht.
+Der Text nennt die Anzahl seiner Punkte oder Kapitel nur, wenn sie den Lesern hilft. Dasselbe gilt für Angaben wie „in den Abschnitten A bis H“.
 
-**Warum:** Ändert sich die Menge, stimmt der Satz nicht mehr. Solche Fehler fallen kaum auf.
+**Warum:** Kommt ein Teil dazu oder fällt einer weg, stimmt die Angabe nicht mehr. Nennt sie ohnehin alle Teile, erfahren Leser daraus nichts.
 
 **Nicht so:**
 
-> Die folgenden sieben Punkte aus Abschnitt 3.2 müssen vor der Abnahme erledigt sein.
+> Die Anleitung hat die Abschnitte A bis H. In den Abschnitten A bis H finden Sie Hinweise zur Pflege der Geräte. Beachten Sie dabei die folgenden fünf Punkte.
 
 **Eher so:**
 
-> Vor der Abnahme müssen diese Punkte erledigt sein.
+> In der Anleitung finden Sie Hinweise zur Pflege der Geräte. Beachten Sie dabei die folgenden Punkte.
 
-**Ausnahme:** Zahlen, die zur Sache gehören, bleiben. „Drehen Sie alle vier Schrauben fest“ braucht die Zahl, weil man sonst eine vergessen kann.
+**Ausnahme:** Eine echte Auswahl darf genannt werden: „Maße für den Einbau stehen nur in den Abschnitten C und D.“ Auch Zahlen, die zur Sache gehören, bleiben: „Drehen Sie alle vier Schrauben fest.“
+
+### Der letzte Satz wiederholt nicht
+
+Ein Absatz endet, wenn alles gesagt ist. Ein Schlusssatz, der nur wiederholt, entfällt.
+
+**Warum:** Leser erwarten am Ende etwas Neues.
+
+**Nicht so:**
+
+> Gießen Sie die Tomaten morgens. Das Wasser verdunstet dann langsamer, und nasse Blätter trocknen im Lauf des Tages ab. Zusammenfassend lässt sich sagen, dass das Gießen am Morgen klare Vorteile hat.
+
+**Eher so:**
+
+> Gießen Sie die Tomaten morgens. Das Wasser verdunstet dann langsamer, und nasse Blätter trocknen im Lauf des Tages ab.
+
+**Ausnahme:** Ein langer Text darf mit einer Zusammenfassung enden, wenn die Überschrift sie so nennt.
 
 ## Den Text aufbauen
 
@@ -222,13 +282,13 @@ Wie viele Punkte, Abschnitte oder Schritte ein Text hat, steht nur da, wo die Au
 
 Der erste Satz unter einer Überschrift wiederholt sie nicht. Geht es nicht anders, macht er sie genauer.
 
-**Warum:** Die Überschrift wurde gerade gelesen. Ein Satz, der sie wiederholt, enthält nichts Neues.
+**Warum:** Leser haben die Überschrift gerade gelesen.
 
 **Nicht so:**
 
 > Überschrift: Rückgabe von Büchern
 >
-> Die Rückgabe von Büchern ist ein wichtiger Teil der Ausleihe.
+> Die Rückgabe von Büchern ist ein wichtiger Teil der Ausleihe. Legen Sie Bücher außerhalb der Öffnungszeiten in den Kasten neben dem Eingang.
 
 **Eher so:**
 
@@ -238,67 +298,88 @@ Der erste Satz unter einer Überschrift wiederholt sie nicht. Geht es nicht ande
 
 ### Ein Absatz widerspricht sich nicht
 
-Kein Absatz nimmt zurück, was er eben gesagt hat. Einschränkungen stehen gleich bei der Aussage.
+Kein Absatz nimmt zurück, was er eben gesagt hat. Eine Einschränkung steht gleich bei der Aussage.
 
 **Warum:** Leser wissen sonst nicht, welcher der beiden Sätze gilt.
 
 **Nicht so:**
 
-> Das Verfahren funktioniert mit allen Druckern. Bei älteren Modellen ist es allerdings nicht möglich.
+> Das Ticket gilt in allen Zügen. In Fernzügen gilt es allerdings nicht.
 
 **Eher so:**
 
-> Das Verfahren funktioniert mit Druckern ab Baujahr 2018.
+> Das Ticket gilt in allen Zügen außer in Fernzügen.
 
 ### Drei Glieder nur bei drei Sachen
 
-Zählen Sie auf, was es gibt, und nicht mehr.
+Eine Aufzählung nennt, was es gibt, und nicht mehr.
 
-**Warum:** Sprachmodelle ergänzen oft ein drittes Glied, weil es gut klingt. Leser suchen dann nach einem Unterschied, den es nicht gibt.
+**Warum:** Leser suchen zwischen den Gliedern nach einem Unterschied. Sagt eines dasselbe wie ein anderes, suchen sie vergeblich.
 
 **Nicht so:**
 
-> Die Schulung ist praxisnah, anwendungsorientiert und lebendig.
+> Der Kurs ist kostenlos, gebührenfrei und auch für Anfänger geeignet.
 
 **Eher so:**
 
-> In der Schulung üben die Teilnehmer an ihren eigenen Tabellen.
+> Der Kurs ist kostenlos und auch für Anfänger geeignet.
 
 ### Gleiche Satzanfänge nur mit Absicht
 
 Beginnen mehrere Sätze hintereinander gleich, soll das etwas betonen.
 
-**Warum:** Ohne Absicht wirkt die Wiederholung eintönig. Oft lassen sich die Sätze besser verbinden.
+**Warum:** Leser suchen hinter einer Wiederholung einen Grund. Gibt es keinen, wirkt der Text eintönig.
 
 **Nicht so:**
 
-> Das Programm liest die Datei. Das Programm prüft die Spalten. Das Programm schreibt einen Bericht.
+> Der Automat prüft die Karte. Der Automat bucht den Betrag ab. Der Automat druckt die Quittung.
 
 **Eher so:**
 
-> Das Programm liest die Datei und prüft die Spalten. Danach schreibt es einen Bericht.
+> Der Automat prüft die Karte und bucht den Betrag ab. Danach druckt er die Quittung.
+
+**Ausnahme:** Schritte einer Anleitung dürfen gleich gebaut sein.
+
+### Zusammenhänge stehen im Fließtext
+
+Begründungen, Bedingungen und Folgen stehen in ganzen Sätzen. Listen eignen sich für gleichartige Dinge wie Zutaten oder Schritte.
+
+**Warum:** Stichpunkte stellen Aussagen nur nebeneinander. Wie sie zusammenhängen, müssen Leser dann selbst herausfinden.
+
+**Nicht so:**
+
+> Lüften im Winter:
+>
+> - Dauer: fünf Minuten
+> - Fenster: ganz öffnen, nicht kippen
+> - Gekippte Fenster: Wand kühlt aus
+> - Kalte Wand: Schimmel
+
+**Eher so:**
+
+> Öffnen Sie die Fenster im Winter fünf Minuten lang ganz, statt sie zu kippen. Bei gekippten Fenstern kühlt die Wand aus, und an einer kalten Wand entsteht Schimmel.
 
 ### Der Text ist ohne seine Links verständlich
 
 Was man zum Verstehen braucht, steht im Text selbst. Links vertiefen oder belegen es. Das gilt auch für Hinweise wie „siehe Intranet“.
 
-**Warum:** Links gehen kaputt, und viele Leser folgen ihnen nicht. Außerdem unterbricht jeder Sprung das Lesen.
+**Warum:** Viele Leser folgen einem Link nicht, und manche Links führen irgendwann ins Leere.
 
 **Nicht so:**
 
-> Beachten Sie bei der Einrichtung die Hinweise auf der Herstellerseite.
+> Beachten Sie beim Aufstellen des Kühlschranks die Hinweise auf der Herstellerseite, vor allem den zum Wandabstand von 10 Zentimetern.
 
 **Eher so:**
 
-> Stellen Sie das Gerät mindestens 20 Zentimeter von der Wand entfernt auf, damit die Luft zirkulieren kann. Weitere Maße nennt die Herstellerseite.
+> Stellen Sie den Kühlschrank mit 10 Zentimetern Abstand zur Wand auf. Weitere Hinweise zum Aufstellen stehen auf der Herstellerseite.
 
-**Ausnahme:** Ein Wiki verteilt sein Wissen bewusst auf verlinkte Seiten.
+**Ausnahme:** Ein Wiki verteilt sein Wissen mit Absicht auf verlinkte Seiten. Eine kurze Wiederholung mit Link auf die ausführliche Stelle ist erlaubt.
 
 ### So lang, wie der Gedanke es braucht
 
 Ein Text ist fertig, wenn der Gedanke vollständig ist. Eine Mindestlänge gibt es nicht.
 
-**Warum:** Wer eine Länge füllen will, wiederholt sich. Wer zu stark kürzt, lässt einen Schritt aus.
+**Warum:** Füllstoff kostet die Leser Zeit. Fehlt ein Schritt, verstehen sie den Rest nicht.
 
 **Nicht so:**
 
@@ -306,7 +387,7 @@ Ein Text ist fertig, wenn der Gedanke vollständig ist. Eine Mindestlänge gibt 
 
 **Eher so:**
 
-> Starten Sie den Router neu. Ziehen Sie dazu den Stecker, warten Sie zehn Sekunden und stecken Sie ihn wieder ein.
+> Starten Sie den Router neu, indem Sie ihn aus- und wieder einschalten.
 
 ## Zeichen und Hervorhebungen
 
@@ -314,7 +395,7 @@ Ein Text ist fertig, wenn der Gedanke vollständig ist. Eine Mindestlänge gibt 
 
 Statt eines Gedankenstrichs steht ein Punkt, ein Komma, ein Doppelpunkt oder ein Nebensatz.
 
-**Warum:** Sprachmodelle setzen Gedankenstriche sehr oft. Der Strich verbindet zwei Aussagen, ohne zu sagen, wie sie zusammenhängen.
+**Warum:** Der Strich verbindet zwei Aussagen, ohne zu sagen, wie sie zusammenhängen. Ein Nebensatz oder ein eigener Satz macht das klar.
 
 **Nicht so:**
 
@@ -322,15 +403,31 @@ Statt eines Gedankenstrichs steht ein Punkt, ein Komma, ein Doppelpunkt oder ein
 
 **Eher so:**
 
-> Die Heizung schaltet nachts ab, damit sie weniger Energie verbraucht.
+> Die Heizung schaltet nachts ab und spart so Energie.
 
-**Ausnahme:** Der Bis-Strich bleibt, zum Beispiel in „9–12 Uhr“.
+**Ausnahme:** Der Bis-Strich in „9–12 Uhr“ und der Strich in „Berlin–Hamburg“ bleiben.
+
+### Das Semikolon bleibt die Ausnahme
+
+Zwischen zwei Hauptsätzen steht ein Punkt. Hängen sie zusammen, wird einer davon zum Nebensatz.
+
+**Warum:** Ein Semikolon lässt offen, wie zwei Aussagen zusammenhängen. Im Deutschen ist es außerdem selten.
+
+**Nicht so:**
+
+> Der Drucker ist ausgeschaltet; der Auftrag bleibt in der Warteschlange.
+
+**Eher so:**
+
+> Solange der Drucker ausgeschaltet ist, bleibt der Auftrag in der Warteschlange.
+
+**Ausnahme:** In langen Aufzählungen, deren Glieder selbst Kommas enthalten, kann ein Semikolon helfen.
 
 ### Deutsche Anführungszeichen
 
 Anführungszeichen stehen unten und oben: „…“. Innerhalb einer Anführung stehen einfache: ‚…‘.
 
-**Warum:** Gerade Anführungszeichen stammen von der Schreibmaschine und aus dem Programmcode. In deutschen Texten sind sie falsch gesetzt.
+**Warum:** Leser sehen so, wo eine Anführung beginnt und wo sie endet. Gerade Zeichen sehen an beiden Enden gleich aus.
 
 **Nicht so:**
 
@@ -340,11 +437,11 @@ Anführungszeichen stehen unten und oben: „…“. Innerhalb einer Anführung 
 
 > Klicken Sie auf „Speichern“.
 
-**Ausnahme:** In Code und in Befehlen bleiben die Zeichen, wie die Programmiersprache sie verlangt.
+**Ausnahme:** In Code bleiben die Zeichen, die die Programmiersprache verlangt. Wer »…« oder in der Schweiz «…» verwendet, bleibt dabei.
 
 ### Keine Emojis
 
-Sachtexte kommen ohne Emojis aus.
+Auch vor Überschriften und Listenpunkten steht kein Emoji.
 
 **Warum:** Ein Emoji fügt keine Aussage hinzu, und Vorleseprogramme lesen seinen Namen mit vor.
 
@@ -366,11 +463,11 @@ Fett steht bei dem, was man beim Überfliegen finden muss, zum Beispiel bei Schl
 
 **Nicht so:**
 
-> Der **Vertrag** beginnt am **1. Mai** und läuft **zwei Jahre**, sofern **keine Seite** kündigt.
+> Der **Vertrag** beginnt am **1. Mai** und läuft **zwei Jahre**. Kündigen können Sie **bis zum 31. Januar**.
 
 **Eher so:**
 
-> Der Vertrag beginnt am 1. Mai und läuft zwei Jahre. **Kündigungsfrist:** drei Monate zum Ende der Laufzeit.
+> Der Vertrag beginnt am 1. Mai und läuft zwei Jahre. Kündigen können Sie **bis zum 31. Januar**.
 
 ## Beim Überarbeiten
 
@@ -378,30 +475,38 @@ Fett steht bei dem, was man beim Überfliegen finden muss, zum Beispiel bei Schl
 
 Zitate, Code und andere übernommene Stellen sind gekennzeichnet und bleiben unverändert.
 
-**Warum:** Ein geglättetes Zitat ist falsch. Geänderter Code funktioniert vielleicht nicht mehr.
+**Warum:** Leser verlassen sich darauf, dass ein Zitat stimmt. Geänderter Code funktioniert vielleicht nicht mehr.
 
 **Nicht so:**
 
-> Eine Besucherin schrieb: „Die Ausstellung war sehr informativ und gut strukturiert.“ (Im Original: „War echt spannend, nur zu dunkel.“)
+> Vorher: Eine Besucherin hat im Gästebuch folgende Rückmeldung abgegeben: „War echt spannend, nur zu dunkel.“
+>
+> Nachher: Eine Besucherin schrieb ins Gästebuch: „Die Ausstellung war spannend, aber zu dunkel.“
 
 **Eher so:**
 
-> Eine Besucherin schrieb: „War echt spannend, nur zu dunkel.“
+> Vorher: Eine Besucherin hat im Gästebuch folgende Rückmeldung abgegeben: „War echt spannend, nur zu dunkel.“
+>
+> Nachher: Eine Besucherin schrieb ins Gästebuch: „War echt spannend, nur zu dunkel.“
 
 ### Die Form ändern, nicht die Aussage
 
 Eine Überarbeitung fügt keine Tatsachen hinzu und lässt keine weg. Fehlt eine Angabe, wird sie nachgefragt.
 
-**Warum:** Wer schwammige Sätze klarer macht, gerät leicht ins Erfinden. Dann ist der Text klar, aber falsch.
+**Warum:** Wer unklare Sätze klarer macht, gerät leicht ins Erfinden. Dann ist der Text klar, aber falsch.
 
 **Nicht so:**
 
-> Vorher: Die Lieferung erfolgt zeitnah.
+> Vorher: Wir liefern zeitnah.
 >
-> Nachher: Die Lieferung erfolgt innerhalb von drei Tagen.
+> Nachher: Wir liefern innerhalb von drei Tagen.
 
 **Eher so:**
 
-> Vorher: Die Lieferung erfolgt zeitnah.
+> Vorher: Wir liefern zeitnah.
 >
-> Rückfrage an den Auftraggeber: Innerhalb welcher Frist liefern Sie?
+> Nachher: Wir liefern zeitnah.
+>
+> Frage an den Verfasser: Innerhalb welcher Frist liefern Sie?
+
+**Ausnahme:** Was keine Sachaussage enthält, darf entfallen.

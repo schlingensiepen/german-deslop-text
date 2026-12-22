@@ -3,7 +3,7 @@
 
 Aufruf:  python3 pruefe_text.py DATEI [DATEI ...]     oder  -  für die Standardeingabe
 
-Das Skript meldet Fundstellen und ändert nichts. Ob eine Fundstelle ein Fehler ist,
+Der Text ist Markdown oder reiner Text. Das Skript meldet Fundstellen und ändert nichts. Ob eine Fundstelle ein Fehler ist,
 entscheidet, wer den Text überarbeitet. Code, Zitatblöcke und Text in deutschen
 Anführungszeichen gelten als wörtlich und werden übersprungen.
 
@@ -19,30 +19,48 @@ def bereich(von, bis):
     return chr(von) + "-" + chr(bis)
 
 
-# Flaggen, Bildzeichen, Symbole und Dingbats
-EMOJI = "[" + bereich(0x1F1E6, 0x1F1FF) + bereich(0x1F300, 0x1FAFF) + bereich(0x2600, 0x27BF) + "⭐⭕]"
+# Bildzeichen, Symbole und Pfeile. Haken, Sterne und Kästchen gelten als Schrift und fehlen hier.
+BILD = (bereich(0x1F1E6, 0x1F1FF) + bereich(0x1F300, 0x1FAFF) + bereich(0x2600, 0x2604) + bereich(0x2607, 0x260F)
+        + bereich(0x2614, 0x2665) + bereich(0x2667, 0x2712) + bereich(0x2728, 0x27BF) + bereich(0x23E9, 0x23FA)
+        + bereich(0x2B05, 0x2B07) + bereich(0x231A, 0x231B) + chr(0x25B6) + chr(0x25C0) + "⭐⭕")
+EMOJI = "[" + BILD + "][" + BILD + chr(0x200D) + chr(0xFE0F) + "]*"
+
+ZEIT = r"(?:Mo|Di|Mi|Do|Fr|Sa|So|(?:Mon|Diens|Donners|Frei|Sams|Sonn)tag|Mittwoch|Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)"
 
 MUSTER = [
-    ("emoji", "Emoji entfernen", EMOJI),
+    ("emoji", "Emoji entfernen", EMOJI + "|[0-9#*]" + chr(0xFE0F) + "?" + chr(0x20E3)),
     ("gedankenstrich", "Punkt, Komma, Doppelpunkt oder Nebensatz statt Gedankenstrich",
-     r"—|(?<=\s)–(?=[\s,.])(?!(?<=\d\s–)\s\d)|(?<=[^\W\d]) --? (?=[^\W\d])"),
-    ("semikolon", "Punkt oder Nebensatz statt Semikolon", r"(?<!&amp)(?<!&nbsp)(?<!&lt)(?<!&gt);"),
-    ("anführungszeichen", "deutsche Anführungszeichen setzen: „…“", r'"|”|(?<!\S)“(?=\w)'),
+     r"—|(?<=\s)–(?=[\s,.])|(?<=[^\W\d]) --? (?=[^\W\d])|(?<=[^\W\d])--(?=[^\W\d])"),
+    ("semikolon", "Punkt oder Nebensatz statt Semikolon", r";"),
+    ("anführungszeichen", "deutsche Anführungszeichen setzen: „…“", r'(?<!\d)"|”|(?<!\S)“(?=\w)'),
     ("chat-rest", "Rest aus dem Chat entfernen",
-     r"\bGerne!|\bHier ist (?:die|der|das|eine|ein|dein|deine|Ihre?) (?:überarbeitete|gewünschte|angepasste|neue)"
-     r"|[Ii]ch hoffe, [^.!?\n]{1,50} (?:hilft|helfen|gefällt)\b|[Ll]ass(?:en Sie)? (?:es )?mich wissen|[Ss]tand meines Wissens"
-     r"|[Mm]öchtest du, dass ich|\bSoll ich (?:dir|Ihnen|noch|auch|daraus)\b"),
+     r"\bGerne!|\b(?:Gerne|Natürlich|Klar|Selbstverständlich)[!.,] [Hh]ier (?:ist|sind|kommt)|\bGute Frage!"
+     r"|\bHier ist (?:deine?|Ihre?|die (?:überarbeitete|gewünschte|angepasste)|der (?:überarbeitete|gewünschte|angepasste))\b"
+     r"|[Ii]ch hoffe, [^.!?\n]{1,50} (?:hilft|helfen|gefällt|hilfreich)\b|[Ll]ass(?:en Sie)? (?:es )?mich wissen"
+     r"|[Ss]tand meines Wissens|[Mm]öchte(?:st du|n Sie), dass ich|[Ww]enn (?:du möchtest|Sie möchten), kann ich"
+     r"|\bSoll ich (?:dir|Ihnen|noch|auch|daraus)\b"),
     ("ankündigung", "mit der Aussage beginnen",
-     r"[Ii]m Folgenden\b|[Ii]n diesem (?:Abschnitt|Kapitel|Artikel|Dokument) (?:wird|werden|geht|erfahren|zeigen|erläutern)"),
+     r"[Ii]m Folgenden\b|[Nn]achfolgend (?:wird|werden)\b"
+     r"|[Ii]n diesem (?:Abschnitt|Kapitel|Artikel|Dokument) (?:wird|werden|geht|erfahren|zeigen|erläutern)"
+     r"|[Dd]ieser? (?:Abschnitt|Kapitel|Artikel) (?:erklärt|beschreibt|zeigt|erläutert|behandelt)\b"),
     ("floskel", "streichen oder durch die Aussage ersetzen",
      r"[Ee]s ist (?:grundsätzlich |stets |auch )?zu beachten|[Ee]s (?:gilt|ist) (?:zu betonen|hervorzuheben|festzuhalten)"
-     r"|[Ii]m Rahmen de[rs]\b|[Ii]n der heutigen (?:Zeit|Welt)|[Aa]bschließend lässt sich sagen"
-     r"|[Nn]icht zuletzt\b|[Zz]usammenfassend lässt sich|[Ll]etztendlich\b"),
+     r"|[Ee]s sei (?:darauf hingewiesen|angemerkt|erwähnt)|[Ii]m Rahmen de[rs] [^\W\d_]*(?:ung|tion|tät|projekts?)\b"
+     r"|[Ii]n der heutigen (?:Zeit|Welt)|[Aa]bschließend lässt sich sagen|[Nn]icht zuletzt\b"
+     r"|[Zz]usammenfassend (?:lässt sich|kann man)|[Ll]etztendlich\b"),
     ("bedeutung", "sagen, wofür es wichtig ist",
-     r"von (?:zentraler|entscheidender|großer|hoher|besonderer) Bedeutung"
-     r"|(?:zentrale|wichtige|entscheidende|große|wesentliche) Rolle\b|[Ee]s ist wichtig,? (?:zu|dass)\b"),
+     r"von (?:zentraler|entscheidender|großer|hoher|besonderer) (?:Bedeutung|Wichtigkeit)"
+     r"|spiel(?:t|en) (?:dabei |hier |auch )?eine (?:zentrale|wichtige|entscheidende|große|wesentliche) Rolle\b"
+     r"|[Ee]s ist wichtig,? (?:zu|dass)\b"),
     ("gegensatz", "nur, wenn Leser das Verneinte wirklich annehmen",
-     r"\b(?:[Nn]icht|[Kk]eine?[nmrs]?)\b[^.!?:]{1,120}?,? sondern\b"),
+     r"\b(?:[Nn]icht(?! nur\b| allein\b)|[Kk]eine?[nmrs]?)\b(?:(?!\n[ \t]*(?:\n|[-*+] |\d+[.)] |#))[^.!?:]){1,120}? sondern\b"
+     r"|(?<=[.!?] )Sondern\b"),
+    ("nominalstil", "Verb statt Substantiv",
+     r"\berfolg(?:t|en)\b(?! durch\b)|\bDurchführung (?:der|des|einer|eines|von)\b"
+     r"|\bzu[rm] (?:Anwendung|Durchführung|Einsatz) (?:komm|bring|gelang)\w*"),
+    ("absicherung", "eine Einschränkung genügt",
+     r"\bk(?:ann|önnen|önnte|önnten)\b[^.!?\n]{0,30}\b(?:möglicherweise|eventuell|unter Umständen|gegebenenfalls|vielleicht)\b"
+     r"|\b(?:möglicherweise|eventuell|unter Umständen|gegebenenfalls|vielleicht)\b[^.!?\n]{0,30}\b(?:möglicherweise|eventuell|unter Umständen|gegebenenfalls|vielleicht)\b"),
 ]
 
 MAX_WOERTER = 30
@@ -58,15 +76,37 @@ def verdecken(text):
         (r"\A---\n.*?\n---(?=\n|\Z)", re.S),
         (r"<!--.*?-->", re.S),
         (r"^[ \t]*(`{3,}|~{3,}).*?(?:^[ \t]*\1[^\n]*$|\Z)", re.S | re.M),
-        (r"`+[^`\n]+`+", 0),
+        (r"(?<!`)(`+)(?!`)[^\n]*?[^`\n]\1(?!`)", 0),
         (r"^[ \t]*>.*$", re.M),
-        (r"(?<=\])\([^)\s]*(?:\s\"[^\"]*\")?\)", 0),
+        (r"(?<=\])\((?:[^()\s]|\([^()\s]*\))*(?:\s\"[^\"]*\")?\)", 0),
         (r"https?://\S+", 0),
+        (r"&#?\w+;", 0),
         (r"</?[A-Za-z][^<>\n]*>", 0),
         (r"(?<=„)[^„“”\"]*(?=“)", 0),
     ):
         text = re.sub(muster, leer, text, flags=flags)
-    return text
+    zeilen, davor, liste = text.split("\n"), "", False
+    for i, zeile in enumerate(zeilen):
+        if re.match(r"\s*(?:[-*+]|\d+[.)])\s", zeile):
+            liste = True
+        elif zeile.strip() and not zeile.startswith((" ", "\t")):
+            liste = False
+        if zeile.startswith(("    ", "\t")) and not liste and (not davor.strip() or davor.startswith(("    ", "\t"))):
+            zeilen[i] = " " * len(zeile)  # eingerückter Code
+        davor = zeile
+    return "\n".join(zeilen)
+
+
+def erlaubter_strich(text, t):
+    """Bis-Strich mit Leerzeichen, leere Tabellenzelle oder Überschrift."""
+    if "–" not in t.group(0) and " - " not in t.group(0):
+        return False
+    anfang = text.rfind("\n", 0, t.start()) + 1
+    davor, danach = text[anfang:t.start()].rstrip(), text[t.end():].split("\n", 1)[0].lstrip()
+    return bool(davor.startswith("#")
+                or re.search(r"\|$", davor) and danach.startswith("|")
+                or re.search(r"\d(?: Uhr| €| %)?$", davor) and re.match(r"\d", danach)
+                or re.search(r"\b" + ZEIT + r"\.?$", davor) and re.match(ZEIT + r"\b", danach))
 
 
 def absaetze(text):
@@ -87,12 +127,14 @@ def absaetze(text):
         pos += len(zeile)
 
 
-ABKUERZUNG = r"(?<!\bz\.)(?<!\bB\.)(?<!\bd\.)(?<!\bh\.)(?<!\bu\.)(?<!\ba\.)(?<!\bbzw\.)(?<!\bca\.)(?<!\bNr\.)(?<!\d\.)"
+ABKUERZUNG = "".join(r"(?<!\b" + a + r"\.)" for a in
+                     ("z", "B", "d", "h", "u", "a", "bzw", "ca", "Nr", "ggf", "inkl", "vgl", "Dr", "Prof", "Abs",
+                      "Art", "evtl", "exkl", "St", "Tel", r"\d", r"\d\d"))
 
 
 def saetze(absatz):
     pos = 0
-    for ende in list(re.finditer(ABKUERZUNG + r"(?<=[.!?])\**\s+", absatz)) + [None]:
+    for ende in list(re.finditer(ABKUERZUNG + r"[.!?]?(?:(?<=[.!?])|(?<=[.!?]“)|(?<=[.!?]\)))\**\s+(?![a-zäöü])", absatz)) + [None]:
         stueck = absatz[pos:ende.start() if ende else len(absatz)]
         if stueck.strip():
             yield pos + len(stueck) - len(stueck.lstrip()), stueck.strip()
@@ -101,7 +143,13 @@ def saetze(absatz):
 
 
 def staemme(text):
-    return {w.lower()[:5] for w in re.findall(r"[^\W\d_]{5,}", text)}
+    return [w.lower()[:5] for w in re.findall(r"[^\W\d_]{5,}", text)]
+
+
+def anfang(satz):
+    """Erstes Wort, bei Artikeln die ersten zwei."""
+    worte = satz.split()
+    return " ".join(worte[:2] if worte[0] in ("Der", "Die", "Das", "Ein", "Eine") else worte[:1])
 
 
 def pruefe(text):
@@ -116,6 +164,8 @@ def pruefe(text):
 
     for regel, hinweis, muster in MUSTER:
         for t in re.finditer(muster, sicht):
+            if regel == "gedankenstrich" and erlaubter_strich(sicht, t):
+                continue
             kurz = t.end() - t.start() < 4
             a, b = (max(0, t.start() - 20), t.end() + 20) if kurz else t.span()
             melden(t.start(), regel, hinweis, text[a:b])
@@ -126,20 +176,20 @@ def pruefe(text):
             kopf = absatz
             continue
         fett = re.findall(r"\*\*[^*\n]+\*\*", absatz)
-        if len(fett) > MAX_FETT:
+        if len(fett) > MAX_FETT and not absatz.lstrip().startswith("|"):
             melden(start, "fett", f"{len(fett)} fette Stellen in einem Absatz", absatz)
         liste = list(saetze(absatz))
         for pos, satz in liste:
             woerter = len(re.findall(r"\w+", satz))
             if woerter > MAX_WOERTER and not satz.startswith("|"):
                 melden(start + pos, "langer-satz", f"{woerter} Wörter, in mehrere Sätze teilen", satz)
-        anfaenge = [" ".join(s.split()[:2]) for _, s in liste]
+        anfaenge = [anfang(s) for _, s in liste]
         for i in range(2, len(anfaenge)):
             if anfaenge[i] == anfaenge[i - 1] == anfaenge[i - 2] and (i == 2 or anfaenge[i - 3] != anfaenge[i]):
                 melden(start + liste[i][0], "satzanfang", "drei Sätze beginnen gleich", liste[i][1])
         if kopf and liste:
-            k = staemme(kopf)
-            if len(k) >= 2 and k <= staemme(liste[0][1]):
+            k, s = staemme(kopf), staemme(liste[0][1])
+            if k and k == s[:len(k)] and re.match(r"(?:(?:Der|Die|Das|Eine?)\s+)?" + k[0], liste[0][1], re.I):
                 melden(start, "überschrift", "erster Satz wiederholt die Überschrift", liste[0][1])
         kopf = ""
     return sorted(funde)
@@ -153,9 +203,9 @@ def main(argumente):
     for name in argumente:
         try:
             if name == "-":
-                text = sys.stdin.buffer.read().decode("utf-8")
+                text = sys.stdin.buffer.read().decode("utf-8-sig")
             else:
-                with open(name, encoding="utf-8") as datei:
+                with open(name, encoding="utf-8-sig") as datei:
                     text = datei.read()
         except (OSError, UnicodeDecodeError) as fehler:
             print(f"{name}: {fehler}", file=sys.stderr)

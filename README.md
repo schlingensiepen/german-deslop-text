@@ -1,41 +1,68 @@
 # german-deslop-text
 
-Regeln für klare deutsche Sachtexte, für Menschen und für KI-Agenten.
+Regeln für klare deutsche Sachtexte. Sie richten sich an Menschen, die Anleitungen, Berichte, Dokumentation oder Lehrtexte schreiben, und an KI-Agenten, die solche Texte schreiben oder überarbeiten.
 
-Sprachmodelle schreiben flüssig, aber oft unklar. Sie kündigen an, was gleich kommt, loben, wo eine Angabe fehlt, und verbinden Aussagen, ohne den Zusammenhang zu nennen. Solche Muster heißen im Englischen „AI slop“. Die Regeln hier benennen sie und zeigen an Beispielen, wie es klarer geht.
+Der Name kommt von „Slop“. So heißen im Englischen Texte, die ein Sprachmodell ohne Sorgfalt erzeugt hat. Sie lesen sich flüssig und bleiben doch unklar: Sie kündigen an, statt zu sagen, loben, wo eine Angabe fehlt, und reihen Aussagen aneinander, ohne den Zusammenhang zu nennen. Menschen schreiben dieselben Muster auch. Die Regeln benennen diese Muster, begründen, warum sie das Lesen erschweren, und zeigen an Beispielen, wie es klarer geht.
 
-Ob ein Text von einer KI stammt, können die Regeln nicht feststellen. Sie sind auch nicht dafür gedacht, das zu verbergen.
+Das Ziel ist Klarheit für die Leser. Ob ein Text von einer KI stammt, lässt sich mit den Regeln nicht feststellen. Sie sind auch nicht dafür gedacht, das zu verbergen.
 
-## Was Sie hier finden
+## Inhalt
 
-- [docs/regeln.md](docs/regeln.md) enthält alle Regeln mit Begründung und Beispielen.
-- [skills/german-deslop-text](skills/german-deslop-text/SKILL.md) enthält dieselben Regeln als Skill für KI-Agenten, dazu eine Prüfliste und ein kleines Prüfskript.
+- [docs/regeln.md](docs/regeln.md) enthält alle Regeln, jede mit ihrem Grund, einem Beispielpaar und den Ausnahmen.
+- [skills/german-deslop-text](skills/german-deslop-text/SKILL.md) enthält dieselben Regeln als Skill. Ein Skill ist ein Ordner mit einer Anleitung, die ein KI-Agent bei passenden Aufträgen liest. Zu diesem Skill gehören eine Prüfliste und ein Prüfskript.
+- `tests` enthält die Tests für das Prüfskript und für die Beispiele in den Regeln.
 
 ## Mit den Regeln schreiben
 
-Lesen Sie [die Regeln](docs/regeln.md) einmal durch und nehmen Sie sich einen eigenen Text vor. Jede Regel nennt ihren Grund. So können Sie selbst entscheiden, wann eine Ausnahme sinnvoll ist.
+Lesen Sie [die Regeln](docs/regeln.md) einmal durch und gehen Sie dann einen eigenen Text damit durch. Jede Regel nennt ihren Grund. Passt der Grund in einem Fall nicht, gilt dort auch die Regel nicht.
+
+Die Regeln ändern die Form eines Texts, nie seinen Inhalt. Fehlt in einem Satz eine Angabe, etwa eine Zahl oder ein Grund, hilft keine Regel weiter. Dann müssen Sie die Angabe beschaffen.
+
+## Einen Text prüfen
+
+Das Prüfskript sucht nach Mustern, die ein Programm sicher erkennt, zum Beispiel Gedankenstriche, Semikolons, bekannte Floskeln und Sätze mit mehr als 30 Wörtern. Es braucht Python ab Version 3.8 und keine weiteren Pakete. Der Text ist Markdown oder reiner Text.
+
+```sh
+python3 skills/german-deslop-text/scripts/pruefe_text.py bericht.md
+```
+
+Mit `-` statt eines Dateinamens liest das Skript von der Standardeingabe. Es nennt zu jeder Fundstelle die Zeile und die Regel und ändert nichts. Sein Rückgabewert ist 0 ohne Fundstelle, 1 bei Fundstellen und 2 bei einem Fehler im Aufruf oder beim Lesen.
+
+Eine Fundstelle ist ein Hinweis. Ob sie ein Fehler ist, entscheiden Sie. Die meisten Regeln kann kein Programm prüfen, deshalb ersetzt das Skript das Lesen nicht.
 
 ## Den Skill einrichten
 
-Der Skill ist ein Ordner mit Textdateien. Laden Sie zuerst das Repository herunter:
+Laden Sie zuerst das Repository herunter, also die Ablage dieses Projekts auf GitHub:
 
 ```sh
 git clone https://github.com/schlingensiepen/german-deslop-text.git
 ```
 
-Für Claude Code kopieren Sie den Ordner in Ihr Skill-Verzeichnis:
+Für Claude Code kopieren Sie den Ordner des Skills in Ihr Skill-Verzeichnis (Stand Dezember 2026):
 
 ```sh
 mkdir -p ~/.claude/skills
 cp -r german-deslop-text/skills/german-deslop-text ~/.claude/skills/
 ```
 
-Danach genügt ein Auftrag wie „Überarbeite bericht.md mit dem Skill german-deslop-text“. Anderen Agenten, die Dateien lesen können, nennen Sie den Pfad zur Datei `SKILL.md`.
+Danach genügt ein Auftrag wie „Überarbeite bericht.md mit dem Skill german-deslop-text“. Der Agent ändert dann die Datei und nennt seine Annahmen, Streichungen und offenen Fragen in der Antwort. Mit „Prüfe bericht.md“ bekommen Sie nur Befunde, und die Datei bleibt unverändert.
+
+Anderen Agenten, die Dateien lesen können, nennen Sie den Pfad zur Datei `SKILL.md`.
 
 ## Mitmachen
 
-Die Regeln sind ein Anfang, und Ihre Erfahrung hilft weiter. Einen Wunsch oder Fehler melden Sie als Issue. Für offene Fragen sind die Discussions da, für fertige Vorschläge Pull Requests. Wie das geht, steht in [CONTRIBUTING.md](CONTRIBUTING.md).
+Die Regeln sind nicht vollständig. Melden Sie Muster, die fehlen, und Regeln, die in Ihren Texten nicht passen. Auf GitHub gibt es dafür diese Wege:
+
+- Ein **Issue** ist eine Meldung an das Projekt. Dorthin gehören Wünsche und Fehler.
+- Die **Discussions** sind das Forum des Projekts. Dorthin gehören offene Fragen.
+- Ein **Pull Request** ist ein fertiger Änderungsvorschlag an den Dateien.
+
+Regeln ändern Sie nur in `docs/regeln.md`. Zu einer Änderung am Prüfskript gehört ein Test. Die Einzelheiten stehen in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Lizenz
 
-Die Texte stehen unter [CC BY 4.0](LICENSE). Sie dürfen sie nutzen und verändern, auch geschäftlich, wenn Sie die Quelle nennen. Das Prüfskript und seine Tests stehen unter der [MIT-Lizenz](skills/german-deslop-text/scripts/LICENSE).
+Die Texte stehen unter [CC BY 4.0](LICENSE). Sie dürfen sie nutzen, verändern und weitergeben, auch geschäftlich. Dafür nennen Sie den Urheber, weisen auf die Lizenz hin und kennzeichnen Ihre Änderungen. Die Namensnennung lautet:
+
+> Jörn Schlingensiepen, german-deslop-text, https://github.com/schlingensiepen/german-deslop-text
+
+Das Prüfskript und die Tests stehen unter der [MIT-Lizenz](skills/german-deslop-text/scripts/LICENSE). Sie dürfen beides nutzen, verändern und weitergeben, solange der Lizenztext beiliegt.

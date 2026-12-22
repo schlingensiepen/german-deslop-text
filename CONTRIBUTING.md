@@ -1,30 +1,40 @@
 # Mitmachen
 
-Schön, dass Sie helfen wollen. Es gibt dafür drei Wege.
+Dieses Projekt liegt auf GitHub. Welcher Weg für Ihren Beitrag passt, hängt davon ab, wie fertig er ist.
 
 ## Issue: ein Wunsch oder ein Fehler
 
-Öffnen Sie ein Issue, wenn Sie eine Regel vorschlagen möchten oder etwas nicht stimmt. Für beides gibt es eine Vorlage. Am meisten hilft ein echtes Beispiel. Entfernen Sie daraus vorher Namen und vertrauliche Angaben.
+Ein Issue ist eine Meldung an das Projekt. Sie legen es im Reiter „Issues“ an. Öffnen Sie eines, wenn eine Regel fehlt, wenn eine Regel oder ein Beispiel nicht stimmt oder wenn das Prüfskript falsch meldet.
+
+Beim Anlegen wählen Sie die Vorlage „Regel vorschlagen“ oder „Fehler melden“. Beide liegen im Ordner `.github/ISSUE_TEMPLATE`. Am meisten hilft ein echtes Textbeispiel. Entfernen Sie daraus vorher Namen und vertrauliche Angaben.
 
 ## Discussion: eine offene Frage
 
-Nutzen Sie die Discussions, wenn Sie noch keinen fertigen Wunsch haben. Dort ist Platz für Fragen, Erfahrungen und Widerspruch.
+Die Discussions sind das Forum des Projekts. Dorthin gehört, was noch kein fertiger Wunsch ist, zum Beispiel eine Frage zu einer Regel, eine Erfahrung mit dem Skill oder ein Widerspruch. Auch Geschmacksfragen besprechen Sie am besten zuerst dort.
 
 ## Pull Request: ein fertiger Vorschlag
 
-1. Ändern Sie Regeln nur in `docs/regeln.md`. Die Kopie im Skill und die Prüfliste erzeugen wir daraus neu.
-2. Eine neue Regel braucht eine Begründung, ein schlechtes und ein gutes Beispiel. Schreiben Sie alles in eigenen Worten.
-3. Ändern Sie das Prüfskript, ergänzen Sie einen Test und führen Sie die Tests aus:
+Mit einem Pull Request schlagen Sie eine Änderung an den Dateien selbst vor. Dafür gilt:
 
-   ```sh
-   python3 -m unittest discover tests
-   ```
+- Regeln ändern Sie nur in `docs/regeln.md`. Die Kopie im Ordner des Skills und die Prüfliste in `SKILL.md` entstehen daraus und werden bei jeder Änderung neu erzeugt.
+- Jede Regel hat dieselbe Form: ein Absatz mit der Regel, dann „Warum“, „Nicht so“, „Eher so“ und wahlweise „Ausnahme“. Der erste Absatz erscheint auch in der Prüfliste und muss dort allein verständlich sein.
+- Die Begründung nennt zuerst, was die Leser von der Regel haben.
+- Das gute Beispiel enthält nur Angaben, die schon im schlechten stehen, und lässt keine Tatsache weg. Es verstößt gegen keine andere Regel.
+- Beispiele stammen aus dem Alltag und sind in eigenen Worten geschrieben.
+- Wenn Sie das Prüfskript ändern, ergänzen Sie einen Test.
 
-Wir pflegen die Regeln in einer eigenen Quelle und erzeugen daraus die Dateien hier. Nehmen wir Ihren Vorschlag an, tragen wir ihn zuerst dort ein und führen dann Ihren Pull Request zusammen. Ihr Beitrag bleibt so in der Historie sichtbar.
+Führen Sie vor dem Einreichen die Tests aus und lassen Sie das Prüfskript über die geänderten Texte laufen:
 
-## Was gut passt
+```sh
+python3 -B -m unittest discover tests
+python3 -B skills/german-deslop-text/scripts/pruefe_text.py docs/regeln.md
+```
 
-Eine gute Regel hilft beim Verstehen. Sie gilt für viele Sachtexte und lässt sich an einem Beispiel zeigen. Reine Geschmacksfragen besprechen Sie am besten zuerst in den Discussions.
+Die Regeln entstehen außerhalb dieses Repos. Wer das Repo betreut, übernimmt einen angenommenen Vorschlag zuerst dort und führt danach Ihren Pull Request zusammen. Ihr Beitrag bleibt so in der Historie sichtbar.
+
+## Was eine gute Regel ausmacht
+
+Eine gute Regel hilft Lesern beim Verstehen. Sie gilt für viele Sachtexte, also für Anleitungen, Berichte, Dokumentation und Lehrtexte, und lässt sich an einem Beispiel zeigen. Regeln, die nur dazu dienen, die Herkunft eines Texts zu erkennen oder zu verbergen, passen nicht hierher.
 
 ## Lizenz Ihrer Beiträge
 
