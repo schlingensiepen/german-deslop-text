@@ -6,24 +6,28 @@ Dieses Projekt liegt auf GitHub. Welcher Weg für Ihren Beitrag passt, hängt da
 
 Ein Issue ist eine Meldung an das Projekt. Öffnen Sie eines, wenn eine Regel fehlt, wenn eine Regel oder ein Beispiel nicht stimmt oder wenn das Prüfskript falsch meldet.
 
-- [Regel vorschlagen](https://github.com/schlingensiepen/german-deslop-text/issues/new?template=regel-vorschlagen.md)
-- [Fehler melden](https://github.com/schlingensiepen/german-deslop-text/issues/new?template=fehler-melden.md)
-- [Alle Issues ansehen](https://github.com/schlingensiepen/german-deslop-text/issues)
+- **[Regel vorschlagen](https://github.com/schlingensiepen/german-deslop-text/issues/new?template=regel-vorschlagen.md):** Es öffnet sich ein Textfeld mit kurzen Fragen. Sie beschreiben, welches Muster Sie stört und warum es das Lesen erschwert. Dazu kommen ein Beispiel und Ihr Vorschlag, wie es klarer wäre. Was Sie nicht wissen, lassen Sie offen.
+- **[Fehler melden](https://github.com/schlingensiepen/german-deslop-text/issues/new?template=fehler-melden.md):** Auch hier stehen die Fragen schon im Textfeld. Sie nennen die Stelle und schreiben, was passiert ist und was Sie erwartet haben. Geht es um den Skill, nennen Sie bitte auch den Agenten und das Modell.
+- **[Alle Issues ansehen](https://github.com/schlingensiepen/german-deslop-text/issues):** Hier sehen Sie, was andere schon gemeldet haben. Gibt es Ihr Thema bereits, schreiben Sie einfach einen Kommentar dazu.
 
-Zum Schreiben brauchen Sie ein kostenloses Konto bei GitHub. Am meisten hilft ein echtes Textbeispiel. Entfernen Sie daraus vorher Namen und vertrauliche Angaben.
+Zum Lesen brauchen Sie keine Anmeldung, zum Schreiben ein kostenloses Konto bei GitHub. Ihr Beitrag ist öffentlich. Am meisten hilft ein echtes Textbeispiel. Entfernen Sie daraus vorher Namen und vertrauliche Angaben.
 
 ## Discussion: eine offene Frage
 
 Die Discussions sind das Forum des Projekts. Dorthin gehört, was noch kein fertiger Wunsch ist, zum Beispiel eine Frage zu einer Regel, eine Erfahrung mit dem Skill oder ein Widerspruch. Auch Geschmacksfragen besprechen Sie am besten zuerst dort.
 
-- [Anregung schreiben](https://github.com/schlingensiepen/german-deslop-text/discussions/new?category=ideas)
-- [Erfahrung mit dem Skill berichten](https://github.com/schlingensiepen/german-deslop-text/discussions/4)
-- [Frage stellen](https://github.com/schlingensiepen/german-deslop-text/discussions/new?category=q-a)
-- [Alle Diskussionen ansehen](https://github.com/schlingensiepen/german-deslop-text/discussions)
+- **[Anregung schreiben](https://github.com/schlingensiepen/german-deslop-text/discussions/new?category=ideas):** Sie beginnen ein neues Gespräch mit einem Titel und einem freien Text. Die Idee darf unfertig sein, andere können darauf antworten.
+- **[Erfahrung mit dem Skill berichten](https://github.com/schlingensiepen/german-deslop-text/discussions/4):** Der Link führt zu einem laufenden Gespräch. Schreiben Sie unten einen Kommentar: Womit arbeiten Sie, was hat gut funktioniert und was nicht?
+- **[Frage stellen](https://github.com/schlingensiepen/german-deslop-text/discussions/new?category=q-a):** Hier fragen Sie, wenn Ihnen eine Regel oder der Skill unklar ist. Die hilfreichste Antwort lässt sich markieren, damit andere sie schnell finden.
+- **[Alle Diskussionen ansehen](https://github.com/schlingensiepen/german-deslop-text/discussions):** Hier lesen Sie mit und antworten, wo Sie etwas beitragen möchten.
 
 ## Pull Request: ein fertiger Vorschlag
 
-Mit einem Pull Request schlagen Sie eine Änderung an den Dateien selbst vor. Am einfachsten geht das direkt im Browser: [docs/regeln.md bearbeiten](https://github.com/schlingensiepen/german-deslop-text/edit/main/docs/regeln.md). GitHub legt dafür eine Kopie in Ihrem Konto an und führt Sie zum Pull Request. Dafür gilt:
+Mit einem Pull Request schlagen Sie eine Änderung an den Dateien selbst vor. Am einfachsten geht das direkt im Browser:
+
+- **[docs/regeln.md bearbeiten](https://github.com/schlingensiepen/german-deslop-text/edit/main/docs/regeln.md):** Die Datei mit allen Regeln öffnet sich zum Bearbeiten. GitHub legt dafür eine Kopie in Ihrem Konto an, das Original bleibt unverändert. Nach dem Speichern führt GitHub Sie zum Pull Request. Dort schreiben Sie kurz, was Sie geändert haben und warum.
+
+Ich sehe mir den Vorschlag an und antworte Ihnen dort. Damit er zu den übrigen Regeln passt, gilt:
 
 - Regeln ändern Sie nur in `docs/regeln.md`. Die Kopie im Ordner des Skills und die Prüfliste in `SKILL.md` entstehen daraus. Ich erzeuge sie neu. Sie ändern dort nichts.
 - Jede Regel hat dieselbe Form: ein Absatz mit der Regel, dann „Warum“, „Nicht so“, „Eher so“ und wahlweise „Ausnahme“. Der erste Absatz erscheint auch in der Prüfliste und muss dort allein verständlich sein.
