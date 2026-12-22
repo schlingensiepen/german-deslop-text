@@ -134,7 +134,7 @@ ABKUERZUNG = "".join(r"(?<!\b" + a + r"\.)" for a in
 
 def saetze(absatz):
     pos = 0
-    for ende in list(re.finditer(ABKUERZUNG + r"[.!?]?(?:(?<=[.!?])|(?<=[.!?]“)|(?<=[.!?]\)))\**\s+(?![a-zäöü])", absatz)) + [None]:
+    for ende in list(re.finditer(ABKUERZUNG + r"(?:(?<=[.!?])|(?<=[.!?]“)|(?<=[.!?]\)))\**\s+(?![a-zäöü])", absatz)) + [None]:
         stueck = absatz[pos:ende.start() if ende else len(absatz)]
         if stueck.strip():
             yield pos + len(stueck) - len(stueck.lstrip()), stueck.strip()
@@ -142,8 +142,14 @@ def saetze(absatz):
             pos = ende.end()
 
 
-def staemme(text):
-    return [w.lower()[:5] for w in re.findall(r"[^\W\d_]{5,}", text)]
+def hauptwoerter(text):
+    return [w.lower() for w in re.findall(r"[^\W\d_]{5,}", text)]
+
+
+def gleiches_wort(a, b):
+    """Gleich bis auf eine kurze Endung, etwa Buch und Buches."""
+    kurz, lang = sorted((a, b), key=len)
+    return lang.startswith(kurz) and len(lang) - len(kurz) < 3
 
 
 def anfang(satz):
@@ -188,8 +194,9 @@ def pruefe(text):
             if anfaenge[i] == anfaenge[i - 1] == anfaenge[i - 2] and (i == 2 or anfaenge[i - 3] != anfaenge[i]):
                 melden(start + liste[i][0], "satzanfang", "drei Sätze beginnen gleich", liste[i][1])
         if kopf and liste:
-            k, s = staemme(kopf), staemme(liste[0][1])
-            if k and k == s[:len(k)] and re.match(r"(?:(?:Der|Die|Das|Eine?)\s+)?" + k[0], liste[0][1], re.I):
+            k, s = hauptwoerter(kopf), hauptwoerter(liste[0][1])
+            if (k and len(s) >= len(k) and all(map(gleiches_wort, k, s))
+                    and re.match(r"(?:(?:Der|Die|Das|Eine?)\s+)?" + s[0], liste[0][1], re.I)):
                 melden(start, "überschrift", "erster Satz wiederholt die Überschrift", liste[0][1])
         kopf = ""
     return sorted(funde)

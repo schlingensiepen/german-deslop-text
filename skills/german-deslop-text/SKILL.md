@@ -38,10 +38,11 @@ Diese Grundsätze gelten in jedem Ablauf.
    - Trägt der Satz keine Sachaussage, streichen Sie ihn. Das gilt für Ankündigungen, Floskeln, Reste aus dem Chat, Wiederholungen und Lob ohne nachprüfbare Angabe. Ein Beispiel ist „Die innovative Lösung hebt Ihre Zusammenarbeit auf ein neues Niveau“.
    - Trägt der Satz eine Sachaussage und lässt er sich mit den vorhandenen Angaben klarer fassen, formulieren Sie ihn um.
    - Trägt der Satz eine Sachaussage, der eine Angabe fehlt, bleibt er stehen, auch wenn er dann noch gegen die Regel verstößt. Zitieren Sie ihn in den offenen Fragen. Ein Beispiel ist „Eine regelmäßige Datensicherung ist von zentraler Bedeutung“. Der Satz verlangt eine Sicherung. Wie oft und wofür, müssen Sie erfragen.
+   - Im Zweifel bleibt der Satz stehen und kommt in die offenen Fragen. „Das spart Zeit“ ist zum Beispiel eine Sachaussage, denn man kann nachfragen, wer wobei Zeit spart.
 5. Begründet der Text eine Lösung, ohne das Problem zu nennen, erfinden Sie keines und fragen danach. Beschreibt der Text nur einen Stand oder einen Gegenstand, braucht er kein Problem.
 6. Nennt der Auftrag eine Datei, ändern Sie diese Datei. Eine Kopie legen Sie nur an, wenn der Auftrag eine verlangt. Kam der Text im Gespräch oder dürfen Sie keine Dateien schreiben, steht die neue Fassung in Ihrer Antwort, vor allen Anmerkungen.
 7. Lassen Sie das Prüfskript noch einmal über die neue Fassung laufen.
-8. Nennen Sie in der Antwort getrennt und in dieser Reihenfolge Ihre Annahmen, die Streichungen und die offenen Fragen. Zitieren Sie bei Streichungen und Fragen die Stelle. Eine leere Rubrik entfällt. Haben Sie eine Datei geändert, nennen Sie ihren Pfad.
+8. Nennen Sie in der Antwort getrennt und in dieser Reihenfolge Ihre Annahmen, die Streichungen und die offenen Fragen. Zitieren Sie bei Streichungen und Fragen die Stelle. Eine leere Rubrik entfällt. Haben Sie eine Datei geändert, nennen Sie zuletzt ihren Pfad.
 
 ## Prüfen
 
@@ -94,7 +95,7 @@ Jeder Eintrag nennt den Kern einer Regel. Grund, Beispiele und Ausnahmen stehen 
 - Ein Begriff, ein Wort: Dieselbe Sache heißt im ganzen Text gleich.
 - Fachbegriffe beim ersten Mal erklären: Ein Fachbegriff wird dort erklärt, wo er zum ersten Mal vorkommt. Oft genügt ein Halbsatz.
 - Erfahrung hat einen Träger: Wer sich auf Erfahrung oder Fachleute beruft, sagt, wessen Erfahrung es ist.
-- Was nur heute gilt, trägt ein Datum: Aussagen, die sich bald ändern können, nennen ihren Stand.
+- Was nur heute gilt, trägt ein Datum: Aussagen, die sich bald ändern können, nennen ihren Stand. Zu einem Termin gehört das Jahr.
 
 **Weglassen, was nichts beiträgt**
 
@@ -103,7 +104,7 @@ Jeder Eintrag nennt den Kern einer Regel. Grund, Beispiele und Ausnahmen stehen 
 - Nichts abwehren, was niemand behauptet hat: Eine Verneinung steht nur, wenn Leser das Verneinte wirklich annehmen könnten.
 - Beschreiben statt anpreisen: Der Text sagt, was eine Sache kann. Ob sie gut ist, beurteilen die Leser.
 - Keine Reste aus dem Chat: Anrede, Angebote und Rückfragen aus dem Gespräch mit einem Sprachmodell gehören nicht in den fertigen Text.
-- Anzahlen und Nummern nur, wo sie nötig sind: Der Text nennt die Anzahl seiner Punkte oder Kapitel nur, wenn sie den Lesern hilft. Dasselbe gilt für Angaben wie „in den Abschnitten A bis H“.
+- Anzahlen und Nummern nur, wo sie nötig sind: Der Text nennt die Anzahl seiner eigenen Punkte oder Kapitel nur, wenn Leser sie brauchen. „In den Abschnitten A bis H“ steht nur da, wenn es weitere Abschnitte gibt und die Auskunft wirklich nur dort steht.
 - Der letzte Satz wiederholt nicht: Ein Absatz endet, wenn alles gesagt ist. Ein Schlusssatz, der nur wiederholt, entfällt.
 
 **Den Text aufbauen**
@@ -111,7 +112,7 @@ Jeder Eintrag nennt den Kern einer Regel. Grund, Beispiele und Ausnahmen stehen 
 - Der erste Satz führt weiter: Der erste Satz unter einer Überschrift wiederholt sie nicht. Geht es nicht anders, macht er sie genauer.
 - Ein Absatz widerspricht sich nicht: Kein Absatz nimmt zurück, was er eben gesagt hat. Eine Einschränkung steht gleich bei der Aussage.
 - Drei Glieder nur bei drei Sachen: Eine Aufzählung nennt, was es gibt, und nicht mehr.
-- Gleiche Satzanfänge nur mit Absicht: Beginnen mehrere Sätze hintereinander gleich, soll das etwas betonen.
+- Gleiche Satzanfänge nur mit Absicht: Mehrere Sätze hintereinander beginnen nur dann gleich, wenn das etwas betonen soll.
 - Zusammenhänge stehen im Fließtext: Begründungen, Bedingungen und Folgen stehen in ganzen Sätzen. Listen eignen sich für gleichartige Dinge wie Zutaten oder Schritte.
 - Der Text ist ohne seine Links verständlich: Was man zum Verstehen braucht, steht im Text selbst. Links vertiefen oder belegen es. Das gilt auch für Hinweise wie „siehe Intranet“.
 - So lang, wie der Gedanke es braucht: Ein Text ist fertig, wenn der Gedanke vollständig ist. Eine Mindestlänge gibt es nicht.
@@ -119,7 +120,7 @@ Jeder Eintrag nennt den Kern einer Regel. Grund, Beispiele und Ausnahmen stehen 
 **Zeichen und Hervorhebungen**
 
 - Kein Gedankenstrich im Fließtext: Statt eines Gedankenstrichs steht ein Punkt, ein Komma, ein Doppelpunkt oder ein Nebensatz.
-- Das Semikolon bleibt die Ausnahme: Zwischen zwei Hauptsätzen steht ein Punkt. Hängen sie zusammen, wird einer davon zum Nebensatz.
+- Das Semikolon bleibt die Ausnahme: Statt eines Semikolons steht ein Punkt. Hängen die Aussagen zusammen, wird eine davon zum Nebensatz.
 - Deutsche Anführungszeichen: Anführungszeichen stehen unten und oben: „…“. Innerhalb einer Anführung stehen einfache: ‚…‘.
 - Keine Emojis: Auch vor Überschriften und Listenpunkten steht kein Emoji.
 - Fett bleibt sparsam: Fett steht bei dem, was man beim Überfliegen finden muss, zum Beispiel bei Schlüsselbegriffen und Warnungen.

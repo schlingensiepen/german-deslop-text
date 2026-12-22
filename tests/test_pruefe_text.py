@@ -86,6 +86,7 @@ class Skript(unittest.TestCase):
                      "Text.\n\n    a; b\n", "- Das geht nicht\n- Anderes geht\n\nWir prüfen, sondern gehen.",
                      "Geöffnet ist von 9 Uhr – 12 Uhr.", "| **A** | **B** | **C** |\n|---|---|---|",
                      "Im Rahmen der Tür steht ein Kind.", "Sie spielte die große Rolle im Film.",
+                     "# Kosten\n\nKostenlos ist der Eintritt.", "# Preise\n\nPreisgünstig ist das nicht.",
                      "# Rückgabe\n\nFür die Rückgabe gilt eine Frist.",
                      "Der Bau begann im Jahr 2018. " + "Danach " + "ging es schnell " * 9 + "voran."):
             with self.subTest(text):
@@ -102,7 +103,8 @@ class Skript(unittest.TestCase):
                             ("# Datensicherung\n\nDie Datensicherung ist ein Teil der Arbeit.", "überschrift"),
                             ("Nicht die Technik entscheidet. Sondern der Mensch.", "gegensatz"), ("Es klappt--das hilft.", "gedankenstrich"),
                             ("Der Bau begann 2018. Der Bau lief bis 2020. Der Bau endete dann.", "satzanfang"),
-                            ("Er nahm ggf. " + "noch ein Brot " * 10 + "mit.", "langer-satz"), ("Los ⏰", "emoji"), ("Schritt 1" + chr(0xFE0F) + chr(0x20E3) + " folgt.", "emoji")):
+                            ("Er nahm ggf. " + "noch ein Brot " * 10 + "mit.", "langer-satz"), ("Los ⏰", "emoji"), ("Heute hilft uns Dr. Meier " + "noch ein Mal " * 10 + "aus.", "langer-satz"),
+                            ("Am 3. Mai kommt z. B. Besuch " + "noch ein Mal " * 10 + "her.", "langer-satz"), ("Schritt 1" + chr(0xFE0F) + chr(0x20E3) + " folgt.", "emoji")):
             with self.subTest(text):
                 self.assertEqual(regeln(text), [regel])
 

@@ -16,7 +16,7 @@ Die Discussions sind das Forum des Projekts. Dorthin gehört, was noch kein fert
 
 Mit einem Pull Request schlagen Sie eine Änderung an den Dateien selbst vor. Dafür gilt:
 
-- Regeln ändern Sie nur in `docs/regeln.md`. Die Kopie im Ordner des Skills und die Prüfliste in `SKILL.md` entstehen daraus und werden bei jeder Änderung neu erzeugt.
+- Regeln ändern Sie nur in `docs/regeln.md`. Die Kopie im Ordner des Skills und die Prüfliste in `SKILL.md` entstehen daraus. Wer das Repo betreut, erzeugt sie neu. Sie ändern dort nichts.
 - Jede Regel hat dieselbe Form: ein Absatz mit der Regel, dann „Warum“, „Nicht so“, „Eher so“ und wahlweise „Ausnahme“. Der erste Absatz erscheint auch in der Prüfliste und muss dort allein verständlich sein.
 - Die Begründung nennt zuerst, was die Leser von der Regel haben.
 - Das gute Beispiel enthält nur Angaben, die schon im schlechten stehen, und lässt keine Tatsache weg. Es verstößt gegen keine andere Regel.

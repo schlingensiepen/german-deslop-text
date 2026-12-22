@@ -142,11 +142,11 @@ Wer sich auf Erfahrung oder Fachleute beruft, sagt, wessen Erfahrung es ist.
 
 **Eher so:**
 
-> Unsere letzten vier Umzüge dauerten alle länger als geplant.
+> Nach unserer Erfahrung aus den letzten vier Umzügen dauert ein Umzug länger als geplant.
 
 ### Was nur heute gilt, trägt ein Datum
 
-Aussagen, die sich bald ändern können, nennen ihren Stand.
+Aussagen, die sich bald ändern können, nennen ihren Stand. Zu einem Termin gehört das Jahr.
 
 **Warum:** Viele Leser kommen erst Monate oder Jahre später. „Aktuell“ und „derzeit“ sagen ihnen dann nichts mehr.
 
@@ -248,9 +248,9 @@ Anrede, Angebote und Rückfragen aus dem Gespräch mit einem Sprachmodell gehör
 
 ### Anzahlen und Nummern nur, wo sie nötig sind
 
-Der Text nennt die Anzahl seiner Punkte oder Kapitel nur, wenn sie den Lesern hilft. Dasselbe gilt für Angaben wie „in den Abschnitten A bis H“.
+Der Text nennt die Anzahl seiner eigenen Punkte oder Kapitel nur, wenn Leser sie brauchen. „In den Abschnitten A bis H“ steht nur da, wenn es weitere Abschnitte gibt und die Auskunft wirklich nur dort steht.
 
-**Warum:** Kommt ein Teil dazu oder fällt einer weg, stimmt die Angabe nicht mehr. Nennt sie ohnehin alle Teile, erfahren Leser daraus nichts.
+**Warum:** Kommt ein Teil dazu oder fällt einer weg, stimmt die Angabe nicht mehr. Sind ohnehin alle Abschnitte gemeint, erfahren Leser daraus nichts.
 
 **Nicht so:**
 
@@ -260,7 +260,7 @@ Der Text nennt die Anzahl seiner Punkte oder Kapitel nur, wenn sie den Lesern hi
 
 > In der Anleitung finden Sie Hinweise zur Pflege der Geräte. Beachten Sie dabei die folgenden Punkte.
 
-**Ausnahme:** Eine echte Auswahl darf genannt werden: „Maße für den Einbau stehen nur in den Abschnitten C und D.“ Auch Zahlen, die zur Sache gehören, bleiben: „Drehen Sie alle vier Schrauben fest.“
+**Ausnahme:** Zahlen, die zur Sache gehören, bleiben: „Drehen Sie alle vier Schrauben fest.“ Auch die Nummern an Kapiteln und Schritten bleiben.
 
 ### Der letzte Satz wiederholt nicht
 
@@ -328,7 +328,7 @@ Eine Aufzählung nennt, was es gibt, und nicht mehr.
 
 ### Gleiche Satzanfänge nur mit Absicht
 
-Beginnen mehrere Sätze hintereinander gleich, soll das etwas betonen.
+Mehrere Sätze hintereinander beginnen nur dann gleich, wenn das etwas betonen soll.
 
 **Warum:** Leser suchen hinter einer Wiederholung einen Grund. Gibt es keinen, wirkt der Text eintönig.
 
@@ -373,7 +373,7 @@ Was man zum Verstehen braucht, steht im Text selbst. Links vertiefen oder belege
 
 **Eher so:**
 
-> Stellen Sie den Kühlschrank mit 10 Zentimetern Abstand zur Wand auf. Weitere Hinweise zum Aufstellen stehen auf der Herstellerseite.
+> Stellen Sie den Kühlschrank mit 10 Zentimetern Abstand zur Wand auf. Beachten Sie auch die weiteren Hinweise auf der Herstellerseite.
 
 **Ausnahme:** Ein Wiki verteilt sein Wissen mit Absicht auf verlinkte Seiten. Eine kurze Wiederholung mit Link auf die ausführliche Stelle ist erlaubt.
 
@@ -411,7 +411,7 @@ Statt eines Gedankenstrichs steht ein Punkt, ein Komma, ein Doppelpunkt oder ein
 
 ### Das Semikolon bleibt die Ausnahme
 
-Zwischen zwei Hauptsätzen steht ein Punkt. Hängen sie zusammen, wird einer davon zum Nebensatz.
+Statt eines Semikolons steht ein Punkt. Hängen die Aussagen zusammen, wird eine davon zum Nebensatz.
 
 **Warum:** Ein Semikolon lässt offen, wie zwei Aussagen zusammenhängen. Im Deutschen ist es außerdem selten.
 
