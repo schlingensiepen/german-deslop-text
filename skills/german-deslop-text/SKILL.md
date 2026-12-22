@@ -25,9 +25,10 @@ Diese Grundsätze gelten in jedem Ablauf.
 1. Klären Sie, wer den Text liest und was die Leser danach wissen oder tun sollen. Lässt sich das aus dem Auftrag erschließen, treffen Sie eine Annahme und nennen sie in der Antwort. Sonst fragen Sie, bevor Sie schreiben.
 2. Lesen Sie die [Prüfliste](#prüfliste). Grund, Beispiele und Ausnahmen jeder Regel stehen in [references/regeln.md](references/regeln.md). Schlagen Sie dort nach, wenn Sie bei einer Regel unsicher sind.
 3. Sammeln Sie die Angaben, die der Text braucht. Fehlt eine, ohne die der Text seinen Zweck verfehlt, fragen Sie, bevor Sie schreiben. Fehlt eine Nebensache, schreiben Sie den Text ohne die Aussage und nennen die Lücke in der Antwort.
-4. Schreiben Sie den Text. Nennt der Auftrag eine Zieldatei, schreiben Sie ihn dorthin. Sonst steht er in Ihrer Antwort, vor allen Anmerkungen.
-5. Lassen Sie das [Prüfskript](#das-prüfskript) laufen und gehen Sie den Text danach mit der Prüfliste durch.
-6. Nennen Sie in der Antwort Ihre Annahmen und die offenen Fragen. Eine leere Rubrik entfällt.
+4. Schreiben Sie einen Entwurf.
+5. Prüfen Sie ihn mit dem [Prüfskript](#das-prüfskript) und danach mit der Prüfliste. Bessern Sie nach.
+6. Geben Sie den fertigen Text aus. Nennt der Auftrag eine Zieldatei, schreiben Sie ihn dorthin. Sonst steht er in Ihrer Antwort, vor allen Anmerkungen.
+7. Nennen Sie in der Antwort Ihre Annahmen und die offenen Fragen. Eine leere Rubrik entfällt.
 
 ## Überarbeiten
 
@@ -50,7 +51,7 @@ Diese Grundsätze gelten in jedem Ablauf.
 2. Lassen Sie das [Prüfskript](#das-prüfskript) laufen und gehen Sie den Text mit der [Prüfliste](#prüfliste) durch. Fundstellen des Skripts, die Sie für keinen Fehler halten, lassen Sie weg.
 3. Melden Sie die Befunde in der Reihenfolge des Texts. Jeder Befund nennt die Stelle als Zitat, bei einer Datei auch die Zeile, dazu die verletzte Regel und einen Vorschlag.
 4. Fehlt an einer Stelle eine Angabe, steht statt des Vorschlags die Frage, die der Verfasser beantworten muss.
-5. Finden Sie nichts, sagen Sie das in einem Satz. Eine überarbeitete Fassung liefern Sie nur, wenn der Auftrag sie verlangt.
+5. Finden Sie nichts, sagen Sie das in einem Satz. Verlangt der Auftrag auch eine neue Fassung, folgen Sie dem Ablauf [Überarbeiten](#überarbeiten).
 
 ## Das Prüfskript
 
@@ -90,7 +91,7 @@ Jeder Eintrag nennt den Kern einer Regel. Grund, Beispiele und Ausnahmen stehen 
 - Man erkennt, wer handelt: Bei jeder Handlung ist klar, wer sie ausführt. Das Passiv steht sparsam oder mit Absicht.
 - Verben statt Substantive: Was jemand tut, steht im Verb. Blasse Verben wie „erfolgen“ und „durchführen“ zeigen an, dass die Handlung in ein Substantiv gerutscht ist, zum Beispiel in „Durchführung“ oder „Prüfung“.
 - Erst das Problem, dann die Lösung: Führt der Text eine Lösung oder eine Vorschrift ein, zeigt er zuerst das Problem, das sie behebt.
-- „Wichtig“ braucht ein Wofür: Wörter wie „wichtig“, „zentral“ oder „entscheidend“ stehen nur zusammen mit dem Grund. Oft genügt der Grund allein.
+- „Wichtig“ braucht ein Wofür: Wörter wie „wichtig“, „zentral“ oder „entscheidend“ ersetzen keinen Grund. Nennt der Text den Grund, sind sie meist überflüssig.
 - Eine Einschränkung genügt: Jede Aussage trägt höchstens eine Einschränkung. Am besten nennt der Text die Bedingung, unter der sie gilt.
 - Ein Begriff, ein Wort: Dieselbe Sache heißt im ganzen Text gleich.
 - Fachbegriffe beim ersten Mal erklären: Ein Fachbegriff wird dort erklärt, wo er zum ersten Mal vorkommt. Oft genügt ein Halbsatz.
@@ -104,7 +105,7 @@ Jeder Eintrag nennt den Kern einer Regel. Grund, Beispiele und Ausnahmen stehen 
 - Nichts abwehren, was niemand behauptet hat: Eine Verneinung steht nur, wenn Leser das Verneinte wirklich annehmen könnten.
 - Beschreiben statt anpreisen: Der Text sagt, was eine Sache kann. Ob sie gut ist, beurteilen die Leser.
 - Keine Reste aus dem Chat: Anrede, Angebote und Rückfragen aus dem Gespräch mit einem Sprachmodell gehören nicht in den fertigen Text.
-- Anzahlen und Nummern nur, wo sie nötig sind: Der Text nennt die Anzahl seiner eigenen Punkte oder Kapitel nur, wenn Leser sie brauchen. „In den Abschnitten A bis H“ steht nur da, wenn es weitere Abschnitte gibt und die Auskunft wirklich nur dort steht.
+- Teile des Texts nur mit Grund zählen oder nennen: Der Text nennt die Anzahl seiner eigenen Punkte oder Kapitel nur, wenn Leser sie brauchen. „In den Abschnitten A bis H“ steht nur da, wenn es weitere Abschnitte gibt und die Auskunft wirklich nur dort steht.
 - Der letzte Satz wiederholt nicht: Ein Absatz endet, wenn alles gesagt ist. Ein Schlusssatz, der nur wiederholt, entfällt.
 
 **Den Text aufbauen**
@@ -128,7 +129,7 @@ Jeder Eintrag nennt den Kern einer Regel. Grund, Beispiele und Ausnahmen stehen 
 **Beim Überarbeiten**
 
 - Wörtliches bleibt wörtlich: Zitate, Code und andere übernommene Stellen sind gekennzeichnet und bleiben unverändert.
-- Die Form ändern, nicht die Aussage: Eine Überarbeitung fügt keine Tatsachen hinzu und lässt keine weg. Fehlt eine Angabe, wird sie nachgefragt.
+- Die Form ändern, nicht die Aussage: Eine Überarbeitung fügt keine Tatsachen hinzu und lässt keine weg. Fehlt eine Angabe, fragt man nach.
 
 <!-- prüfliste:ende -->
 

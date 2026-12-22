@@ -28,11 +28,11 @@ Bei jeder Handlung ist klar, wer sie ausführt. Das Passiv steht sparsam oder mi
 
 **Nicht so:**
 
-> Der Antrag ist von Ihnen bis zum 15. März einzureichen. Danach wird er vom Prüfungsamt geprüft.
+> Der Antrag ist von Ihnen bis zum 15. März 2027 einzureichen. Danach wird er vom Prüfungsamt geprüft.
 
 **Eher so:**
 
-> Reichen Sie den Antrag bis zum 15. März ein. Danach prüft ihn das Prüfungsamt.
+> Reichen Sie den Antrag bis zum 15. März 2027 ein. Danach prüft ihn das Prüfungsamt.
 
 **Ausnahme:** Das Passiv passt, wenn der Handelnde unbekannt ist oder keine Rolle spielt: „Das Rathaus wurde 1974 gebaut.“
 
@@ -70,7 +70,7 @@ Führt der Text eine Lösung oder eine Vorschrift ein, zeigt er zuerst das Probl
 
 ### „Wichtig“ braucht ein Wofür
 
-Wörter wie „wichtig“, „zentral“ oder „entscheidend“ stehen nur zusammen mit dem Grund. Oft genügt der Grund allein.
+Wörter wie „wichtig“, „zentral“ oder „entscheidend“ ersetzen keinen Grund. Nennt der Text den Grund, sind sie meist überflüssig.
 
 **Warum:** Leser können erst mit dem Grund entscheiden, was sie tun. Das Wort allein behauptet nur, dass etwas Bedeutung hat.
 
@@ -244,7 +244,7 @@ Anrede, Angebote und Rückfragen aus dem Gespräch mit einem Sprachmodell gehör
 
 **Ausnahme:** Wer einen Chat dokumentiert, gibt ihn wörtlich wieder.
 
-### Anzahlen und Nummern nur, wo sie nötig sind
+### Teile des Texts nur mit Grund zählen oder nennen
 
 Der Text nennt die Anzahl seiner eigenen Punkte oder Kapitel nur, wenn Leser sie brauchen. „In den Abschnitten A bis H“ steht nur da, wenn es weitere Abschnitte gibt und die Auskunft wirklich nur dort steht.
 
@@ -367,11 +367,11 @@ Was man zum Verstehen braucht, steht im Text selbst. Links vertiefen oder belege
 
 **Nicht so:**
 
-> Beachten Sie beim Aufstellen des Kühlschranks die Hinweise auf der Herstellerseite, vor allem den zum Wandabstand von 10 Zentimetern.
+> Stellen Sie den Kühlschrank mit dem Wandabstand auf, den Sie auf der Herstellerseite finden (dort: 10 Zentimeter).
 
 **Eher so:**
 
-> Stellen Sie den Kühlschrank mit 10 Zentimetern Abstand zur Wand auf. Beachten Sie auch die weiteren Hinweise auf der Herstellerseite.
+> Stellen Sie den Kühlschrank mit 10 Zentimetern Abstand zur Wand auf. Die Angabe stammt von der Herstellerseite.
 
 **Ausnahme:** Ein Wiki verteilt sein Wissen mit Absicht auf verlinkte Seiten. Eine kurze Wiederholung mit Link auf die ausführliche Stelle ist erlaubt.
 
@@ -463,11 +463,11 @@ Fett steht bei dem, was man beim Überfliegen finden muss, zum Beispiel bei Schl
 
 **Nicht so:**
 
-> Der **Vertrag** beginnt am **1. Mai** und läuft **zwei Jahre**. Kündigen können Sie **bis zum 31. Januar**.
+> Der **Vertrag** beginnt am **1. Mai 2026** und läuft **zwei Jahre**. Kündigen können Sie **bis zum 31. Januar 2028**.
 
 **Eher so:**
 
-> Der Vertrag beginnt am 1. Mai und läuft zwei Jahre. Kündigen können Sie **bis zum 31. Januar**.
+> Der Vertrag beginnt am 1. Mai 2026 und läuft zwei Jahre. Kündigen können Sie **bis zum 31. Januar 2028**.
 
 ## Beim Überarbeiten
 
@@ -491,7 +491,7 @@ Zitate, Code und andere übernommene Stellen sind gekennzeichnet und bleiben unv
 
 ### Die Form ändern, nicht die Aussage
 
-Eine Überarbeitung fügt keine Tatsachen hinzu und lässt keine weg. Fehlt eine Angabe, wird sie nachgefragt.
+Eine Überarbeitung fügt keine Tatsachen hinzu und lässt keine weg. Fehlt eine Angabe, fragt man nach.
 
 **Warum:** Wer unklare Sätze klarer macht, gerät leicht ins Erfinden. Dann ist der Text klar, aber falsch.
 

@@ -18,12 +18,22 @@ Lesen Sie [die Regeln](docs/regeln.md) einmal durch und gehen Sie dann einen eig
 
 Die Regeln ändern die Form eines Texts, nie seinen Inhalt. Fehlt in einem Satz eine Angabe, etwa eine Zahl oder ein Grund, hilft keine Regel weiter. Dann müssen Sie die Angabe beschaffen.
 
+## Das Projekt herunterladen
+
+Der Skill und das Prüfskript liegen im Repository, also in der Ablage dieses Projekts auf GitHub. So laden Sie es herunter:
+
+```sh
+git clone https://github.com/schlingensiepen/german-deslop-text.git
+```
+
+Die folgenden Befehle geben Sie in dem Ordner ein, in dem Sie das Projekt heruntergeladen haben.
+
 ## Einen Text prüfen
 
 Das Prüfskript sucht nach Mustern, die ein Programm sicher erkennt, zum Beispiel Gedankenstriche, Semikolons, bekannte Floskeln und Sätze mit mehr als 30 Wörtern. Es braucht Python ab Version 3.8 und keine weiteren Pakete. Der Text ist Markdown oder reiner Text.
 
 ```sh
-python3 skills/german-deslop-text/scripts/pruefe_text.py bericht.md
+python3 german-deslop-text/skills/german-deslop-text/scripts/pruefe_text.py bericht.md
 ```
 
 Mit `-` statt eines Dateinamens liest das Skript von der Standardeingabe. Es nennt zu jeder Fundstelle die Zeile und die Regel und ändert nichts. Sein Rückgabewert ist 0 ohne Fundstelle, 1 bei Fundstellen und 2 bei einem Fehler im Aufruf oder beim Lesen.
@@ -31,12 +41,6 @@ Mit `-` statt eines Dateinamens liest das Skript von der Standardeingabe. Es nen
 Eine Fundstelle ist ein Hinweis. Ob sie ein Fehler ist, entscheiden Sie. Die meisten Regeln kann kein Programm prüfen, deshalb ersetzt das Skript das Lesen nicht.
 
 ## Den Skill einrichten
-
-Laden Sie zuerst das Repository herunter, also die Ablage dieses Projekts auf GitHub:
-
-```sh
-git clone https://github.com/schlingensiepen/german-deslop-text.git
-```
 
 Für Claude Code kopieren Sie den Ordner des Skills in Ihr Skill-Verzeichnis (Stand Dezember 2026):
 

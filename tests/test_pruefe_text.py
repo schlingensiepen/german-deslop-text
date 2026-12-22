@@ -86,6 +86,13 @@ class Skript(unittest.TestCase):
                      "Text.\n\n    a; b\n", "- Das geht nicht\n- Anderes geht\n\nWir prüfen, sondern gehen.",
                      "Geöffnet ist von 9 Uhr – 12 Uhr.", "| **A** | **B** | **C** |\n|---|---|---|",
                      "Im Rahmen der Tür steht ein Kind.", "Sie spielte die große Rolle im Film.",
+                     "# Kündigung\n\nDie Kündigung muss schriftlich vorliegen.", "Drücken Sie ▶ zum Starten.",
+                     "# Verträge kündigen\n\nVerträge kündigen Sie mit einer Frist von drei Monaten.",
+                     "„Alpha“ prüft. „Beta“ speichert. „Gamma“ sendet.", "Der „Alpha“ läuft. Der „Beta“ steht. Der „Gamma“ ruht.",
+                     "Vom 1. Mai – 3. Juni bleibt das Büro zu.", "Hier ist Ihre Rechnung.", '[1]: https://example.org "Titel"',
+                     '<img\n src="bild.png">', "Das Programm kann die Datei gegebenenfalls neu anlegen.",
+                     "Wer Zeit hat, kann bleiben, und eventuell hilft jemand mit.",
+                     "Es waren 18. Am Tag darauf " + "kam noch " * 13 + "Regen.", "Die E-Mail-Adresse " * 12 + "fehlt.",
                      "# Kosten\n\nKostenlos ist der Eintritt.", "# Preise\n\nPreisgünstig ist das nicht.",
                      "# Rückgabe\n\nFür die Rückgabe gilt eine Frist.",
                      "Der Bau begann im Jahr 2018. " + "Danach " + "ging es schnell " * 9 + "voran."):
@@ -103,7 +110,10 @@ class Skript(unittest.TestCase):
                             ("# Datensicherung\n\nDie Datensicherung ist ein Teil der Arbeit.", "überschrift"),
                             ("Nicht die Technik entscheidet. Sondern der Mensch.", "gegensatz"), ("Es klappt--das hilft.", "gedankenstrich"),
                             ("Der Bau begann 2018. Der Bau lief bis 2020. Der Bau endete dann.", "satzanfang"),
-                            ("Er nahm ggf. " + "noch ein Brot " * 10 + "mit.", "langer-satz"), ("Los ⏰", "emoji"), ("Heute hilft uns Dr. Meier " + "noch ein Mal " * 10 + "aus.", "langer-satz"),
+                            ("Er nahm ggf. " + "noch ein Brot " * 10 + "mit.", "langer-satz"), ("Los ⏰", "emoji"), ("Info " + chr(0x2139) + chr(0xFE0F), "emoji"), ("Das klappt –!", "gedankenstrich"),
+                            ("Die Prüfung erfolgt durch das Amt.", "nominalstil"), ("Die Prüfung erfolgte im März.", "nominalstil"),
+                            ("__Eins__ und __zwei__ und __drei__.", "fett"), ("Hier ist Ihre neue Fassung.", "chat-rest"),
+                            ("Das zeigt Abb. 3 " + "noch ein Mal " * 10 + "gut.", "langer-satz"), ("Heute hilft uns Dr. Meier " + "noch ein Mal " * 10 + "aus.", "langer-satz"),
                             ("Am 3. Mai kommt z. B. Besuch " + "noch ein Mal " * 10 + "her.", "langer-satz"), ("Schritt 1" + chr(0xFE0F) + chr(0x20E3) + " folgt.", "emoji")):
             with self.subTest(text):
                 self.assertEqual(regeln(text), [regel])
