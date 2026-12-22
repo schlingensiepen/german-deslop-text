@@ -1,0 +1,105 @@
+"""Prüft das Skript und die Beispiele in docs/regeln.md. SPDX-License-Identifier: MIT"""
+import importlib.util
+import pathlib
+import re
+import subprocess
+import sys
+import unittest
+
+WURZEL = pathlib.Path(__file__).resolve().parent.parent
+SKRIPT = WURZEL / "skills" / "german-deslop-text" / "scripts" / "pruefe_text.py"
+spec = importlib.util.spec_from_file_location("pruefe_text", SKRIPT)
+modul = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(modul)
+
+
+def regeln(text):
+    return [f[1] for f in modul.pruefe(text)]
+
+
+def beispiele():
+    text = (WURZEL / "docs" / "regeln.md").read_text(encoding="utf-8")
+    for teil in re.split(r"^### ", text, flags=re.M)[1:]:
+        titel = teil.split("\n", 1)[0]
+        nicht, eher = (re.search(r"\*\*" + label + r":\*\*\n\n((?:>.*\n?)+)", teil)
+                       for label in ("Nicht so", "Eher so"))
+        yield (titel, *(re.sub(r"^> ?", "", b[1], flags=re.M) for b in (nicht, eher)))
+
+
+FAELLE = {
+    "emoji": "Fertig ✅",
+    "gedankenstrich": "Das Licht geht aus – das spart Strom.",
+    "semikolon": "Der Antrag liegt vor; die Prüfung läuft.",
+    "anführungszeichen": 'Klicken Sie auf "Weiter.',
+    "chat-rest": "Ich hoffe, das hilft.",
+    "ankündigung": "Im Folgenden geht es um Kabel.",
+    "floskel": "Es ist zu beachten, dass Regen fällt.",
+    "bedeutung": "Ordnung ist von zentraler Bedeutung.",
+    "gegensatz": "Das ist kein Zufall, sondern Absicht.",
+    "langer-satz": "Der Hund " + "läuft schnell " * 16 + "nach Hause.",
+    "fett": "**Eins** und **zwei** und **drei**.",
+    "satzanfang": "Das Rad rollt. Das Rad quietscht. Das Rad bremst.",
+    "überschrift": "# Rückgabe von Büchern\n\nDie Rückgabe von Büchern ist einfach.",
+}
+
+ERWARTET = {
+    "Das Semikolon bleibt die Ausnahme": "semikolon",
+    "„Wichtig“ braucht ein Wofür": "bedeutung",
+    "Keine Füllwörter und Floskeln": "floskel",
+    "Den Inhalt nicht ankündigen": "ankündigung",
+    "Nichts abwehren, was niemand behauptet hat": "gegensatz",
+    "Keine Reste aus dem Chat": "chat-rest",
+    "Gleiche Satzanfänge nur mit Absicht": "satzanfang",
+    "Kein Gedankenstrich im Fließtext": "gedankenstrich",
+    "Deutsche Anführungszeichen": "anführungszeichen",
+    "Keine Emojis": "emoji",
+    "Fett bleibt sparsam": "fett",
+}
+
+
+class Skript(unittest.TestCase):
+    def test_jede_pruefung_schlaegt_an(self):
+        for regel, text in FAELLE.items():
+            with self.subTest(regel):
+                self.assertEqual(regeln(text), [regel])
+        self.assertEqual({m[0] for m in modul.MUSTER} - set(FAELLE), set())
+
+    def test_woertliches_wird_uebersprungen(self):
+        for text in ("```\na; b — c\n```", "Der Befehl `a; b` läuft.", "> Alt; und – neu",
+                     "Er sagte: „Es regnet; wir gehen.“", "---\nname: a; b\n---\nText.",
+                     "Siehe https://example.org/a;b dort.", "<!-- a; b -->"):
+            with self.subTest(text):
+                self.assertEqual(regeln(text), [])
+
+    def test_kein_fehlalarm(self):
+        for text in ("Geöffnet ist 9–12 Uhr.", "Geöffnet ist 9 – 12 Uhr.", "Ein- und Ausgang sind offen.",
+                     "Das kostet z. B. 5 Euro.", "- erster Punkt\n- zweiter Punkt", "„Hallo“, sagte sie."):
+            with self.subTest(text):
+                self.assertEqual(regeln(text), [])
+
+    def test_zeilennummer(self):
+        self.assertEqual(modul.pruefe("Eins.\n\nZwei; drei.")[0][0], 3)
+
+    def test_rueckgabewerte(self):
+        def lauf(eingabe, *arg):
+            return subprocess.run([sys.executable, SKRIPT, *arg], input=eingabe, capture_output=True).returncode
+        self.assertEqual(lauf("Gut.".encode(), "-"), 0)
+        self.assertEqual(lauf("a; b".encode(), "-"), 1)
+        self.assertEqual(lauf(b"", "gibt-es-nicht.md"), 2)
+
+
+class Beispiele(unittest.TestCase):
+    def test_gute_beispiele_ohne_fund(self):
+        for titel, _, eher in beispiele():
+            with self.subTest(titel):
+                self.assertEqual(modul.pruefe(eher), [])
+
+    def test_schlechte_beispiele_werden_gefunden(self):
+        gesehen = {t: regeln(n) for t, n, _ in beispiele()}
+        for titel, regel in ERWARTET.items():
+            with self.subTest(titel):
+                self.assertIn(regel, gesehen[titel])
+
+
+if __name__ == "__main__":
+    unittest.main()
