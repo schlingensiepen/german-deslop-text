@@ -6,7 +6,9 @@ Regeln für klare deutsche Sachtexte. Sie richten sich an Menschen, die Anleitun
 
 Der Name kommt von „Slop“. So heißen im Englischen Texte, die ein Sprachmodell ohne Sorgfalt erzeugt hat. Sie lesen sich flüssig und bleiben doch unklar: Sie kündigen an, statt zu sagen, loben, wo eine Angabe fehlt, und reihen Aussagen aneinander, ohne den Zusammenhang zu nennen. Menschen schreiben dieselben Muster auch. Die Regeln benennen diese Muster, begründen, warum sie das Lesen erschweren, und zeigen an Beispielen, wie es klarer geht.
 
-Das Ziel ist Klarheit für die Leser. Ob ein Text von einer KI stammt, lässt sich mit den Regeln nicht feststellen. Sie sind auch nicht dafür gedacht, das zu verbergen. Ich denke bei einem Sachtext ist es am Ende eigentlich egal, ob der von einer KI geschrieben wurde. Der Sachtext hat ja den primären Zweck Information zu transportieren. Entsprechend sollte er geschrieben sein. An vielen Stellen, gerade im Bereich der Produktdokumentation, wünscht man (oder zumindest ich) sich manchmal regelrecht, der Text sei mit KI geschrieben worden. Weil man die leise Hoffnung hat, dass man ihn dann auch verstehen könnte. 
+Das Ziel ist Klarheit für die Leser. Ob ein Text von einer KI stammt, lässt sich mit den Regeln nicht feststellen. Sie sind auch nicht dafür gedacht, das zu verbergen.
+
+Ich denke, bei einem Sachtext ist es egal, ob ihn eine KI geschrieben hat. Er soll Informationen vermitteln, und so sollte er auch geschrieben sein. Gerade bei Produktdokumentationen wünsche ich mir manchmal regelrecht, der Text wäre von einer KI. Dann hätte ich wenigstens die leise Hoffnung, ihn zu verstehen.
 
 ## Inhalt
 
